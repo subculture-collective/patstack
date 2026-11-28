@@ -37,9 +37,8 @@ class SkillRouteTests(unittest.TestCase):
         graph = router.read(ROOT / 'catalog/skill-routes.json')['skills']
         retired = router.read(ROOT / 'catalog/retired-names.json')
         # These work alone: tool wrappers and file helpers with no real companion step.
-        standalone = {'build-userscripts', 'build-vscode-extensions', 'claude-code-git-safety',
-                      'docx-files', 'find-and-load-skills', 'karakeep-bookmarks', 'pdf-files',
-                      'ralph-workflow', 'use-obsidian-cli'}
+        standalone = {'backtest-trading-strategies', 'find-and-load-skills', 'manage-stripe-account',
+                      'reverse-engineer-binaries-protocols'}
         linked = set(graph) | {edge['skill'] for edges in graph.values() for edge in edges}
         self.assertEqual(names - linked, standalone)
         coined = {'forge', 'smith', 'craft', 'doctor', 'medic', 'atlas', 'baton', 'surgery',

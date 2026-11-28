@@ -3,13 +3,13 @@
   "proofPolicy": "Supported clients declare procedure/deployment contracts; structure and selection evidence do not establish live task behavior. Unreviewed sources are retained for review, not endorsed. Blocked entries cannot be activated through profiles.",
   "skills": {
     "split-test-planner": {
-      "canonicalSource": "library/skills/improve-conversion-rates/references/modes/split-test-planner/guide.md",
-      "owner": "improve-conversion-rates",
+      "canonicalSource": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/split-test-planner/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -395,13 +395,13 @@
       "nearMiss": null
     },
     "ralph-loop-stop": {
-      "canonicalSource": "library/skills/ralph-workflow/references/modes/ralph-loop-stop/guide.md",
-      "owner": "ralph-workflow",
+      "canonicalSource": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-stop/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -734,17 +734,13 @@
       "nearMiss": "Work owned by another vault."
     },
     "research-market-positioning": {
-      "canonicalSource": "library/skills/research-market-positioning",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/research-market-positioning/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"
@@ -767,13 +763,13 @@
       "nearMiss": null
     },
     "rival-dossier": {
-      "canonicalSource": "library/skills/research-market-positioning/references/modes/rival-dossier/guide.md",
-      "owner": "research-market-positioning",
+      "canonicalSource": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/rival-dossier/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -800,17 +796,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "plan-content-strategy": {
-      "canonicalSource": "library/skills/plan-content-strategy",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/plan-content-strategy/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names",
         "catalog/skill-routes.json"
@@ -948,17 +940,13 @@
       "nearMiss": null
     },
     "build-with-cursor-sdk": {
-      "canonicalSource": "library/skills/build-with-cursor-sdk",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/build-with-cursor-sdk/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -966,13 +954,13 @@
       "nearMiss": null
     },
     "customer-voice-miner": {
-      "canonicalSource": "library/skills/research-market-positioning/references/modes/customer-voice-miner/guide.md",
-      "owner": "research-market-positioning",
+      "canonicalSource": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/customer-voice-miner/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -980,17 +968,13 @@
       "nearMiss": null
     },
     "configure-opencode": {
-      "canonicalSource": "library/skills/configure-opencode",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/configure-opencode/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"
@@ -999,17 +983,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "present-data-findings": {
-      "canonicalSource": "library/skills/present-data-findings",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/present-data-findings/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1127,19 +1107,13 @@
       "nearMiss": null
     },
     "build-userscripts": {
-      "canonicalSource": "library/skills/build-userscripts",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/build-userscripts/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "selection-tested",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-10-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "reports/structure.json",
         "reports/six-recommendations-verification-2026-10-03.json"
@@ -1148,17 +1122,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "build-web-games": {
-      "canonicalSource": "library/skills/build-web-games",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/build-web-games/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1239,17 +1209,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "docx-files": {
-      "canonicalSource": "library/skills/docx-files",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/docx-files/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1425,17 +1391,13 @@
       "nearMiss": "Just audit this page and report its generic patterns; do not edit code or generate DESIGN.md."
     },
     "improve-game-design": {
-      "canonicalSource": "library/skills/improve-game-design",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/improve-game-design/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1529,15 +1491,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "claude-code-git-safety": {
-      "canonicalSource": "library/skills/claude-code-git-safety",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/claude-code-git-safety/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1594,17 +1554,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "diagnose-reasoning": {
-      "canonicalSource": "library/skills/diagnose-reasoning",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/diagnose-reasoning/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1899,17 +1855,13 @@
       "nearMiss": null
     },
     "karakeep-bookmarks": {
-      "canonicalSource": "library/skills/karakeep-bookmarks",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/karakeep-bookmarks/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -1961,19 +1913,13 @@
       "nearMiss": null
     },
     "tradingview-lightweight-charts": {
-      "canonicalSource": "library/skills/tradingview-lightweight-charts",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/tradingview-lightweight-charts/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-11-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2116,13 +2062,13 @@
       "nearMiss": null
     },
     "persuasion-levers": {
-      "canonicalSource": "library/skills/improve-conversion-rates/references/modes/persuasion-levers/guide.md",
-      "owner": "improve-conversion-rates",
+      "canonicalSource": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/persuasion-levers/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -2169,17 +2115,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "analyze-ram-dumps": {
-      "canonicalSource": "library/skills/analyze-ram-dumps",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/analyze-ram-dumps/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2340,17 +2282,13 @@
       "nearMiss": null
     },
     "check-and-tune-systems": {
-      "canonicalSource": "library/skills/check-and-tune-systems",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/check-and-tune-systems/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2358,17 +2296,13 @@
       "nearMiss": null
     },
     "use-obsidian-cli": {
-      "canonicalSource": "library/skills/use-obsidian-cli",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/use-obsidian-cli/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2444,19 +2378,13 @@
       "nearMiss": null
     },
     "build-opentui-apps": {
-      "canonicalSource": "library/skills/build-opentui-apps",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/build-opentui-apps/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "selection-tested",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-10-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "reports/structure.json",
         "reports/six-recommendations-verification-2026-10-03.json"
@@ -2477,17 +2405,13 @@
       "nearMiss": null
     },
     "improve-conversion-rates": {
-      "canonicalSource": "library/skills/improve-conversion-rates",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/improve-conversion-rates/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"
@@ -2496,17 +2420,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "plan-ad-campaigns": {
-      "canonicalSource": "library/skills/plan-ad-campaigns",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/plan-ad-campaigns/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2534,17 +2454,13 @@
       "nearMiss": "Work owned by another vault."
     },
     "pci-dss-compliance": {
-      "canonicalSource": "library/skills/pci-dss-compliance",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/pci-dss-compliance/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2552,17 +2468,13 @@
       "nearMiss": null
     },
     "pdf-files": {
-      "canonicalSource": "library/skills/pdf-files",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/pdf-files/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -2720,17 +2632,13 @@
       "blockedReason": "Original personal-style import is not qualified for activation; it depends on Cursor and pstack features and was retired on 2026-11-03."
     },
     "slide-decks": {
-      "canonicalSource": "library/skills/slide-decks",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/slide-decks/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"
@@ -2753,13 +2661,13 @@
       "nearMiss": null
     },
     "slide-story-design": {
-      "canonicalSource": "library/skills/slide-decks/references/modes/slide-story-design/guide.md",
-      "owner": "slide-decks",
+      "canonicalSource": "archive/removed-skills-2026-11-27/slide-decks/references/modes/slide-story-design/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -3211,13 +3119,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "ralph-loop-start": {
-      "canonicalSource": "library/skills/ralph-workflow/references/modes/ralph-loop-start/guide.md",
-      "owner": "ralph-workflow",
+      "canonicalSource": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-start/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -3225,13 +3133,13 @@
       "nearMiss": null
     },
     "ralph-loop-explainer": {
-      "canonicalSource": "library/skills/ralph-workflow/references/base-workflow.md",
-      "owner": "ralph-workflow",
+      "canonicalSource": "archive/removed-skills-2026-11-27/ralph-workflow/references/base-workflow.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -3558,17 +3466,13 @@
       "nearMiss": null
     },
     "manage-sales-pipeline": {
-      "canonicalSource": "library/skills/manage-sales-pipeline",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/manage-sales-pipeline/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -3609,17 +3513,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "create-sales-materials": {
-      "canonicalSource": "library/skills/create-sales-materials",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/create-sales-materials/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -3657,13 +3557,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "opencode-cron": {
-      "canonicalSource": "library/skills/configure-opencode/references/modes/opencode-cron/guide.md",
-      "owner": "configure-opencode",
+      "canonicalSource": "archive/removed-skills-2026-11-27/configure-opencode/references/modes/opencode-cron/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -3718,18 +3618,13 @@
       "nearMiss": null
     },
     "secure-web-code": {
-      "canonicalSource": "skills/secure-web-code",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/secure-web-code/entrypoint.md",
+      "owner": null,
       "scope": "personal",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "codex",
-        "claude"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-10-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "reports/structure.json"
       ],
@@ -3737,18 +3632,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "analyze-code-ownership": {
-      "canonicalSource": "skills/analyze-code-ownership",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/analyze-code-ownership/entrypoint.md",
+      "owner": null,
       "scope": "personal",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "codex",
-        "claude"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-10-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "reports/structure.json"
       ],
@@ -3789,17 +3679,13 @@
       "nearMiss": null
     },
     "improve-seo": {
-      "canonicalSource": "library/skills/improve-seo",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/improve-seo/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4073,17 +3959,13 @@
       "nearMiss": null
     },
     "spreadsheet-files": {
-      "canonicalSource": "library/skills/spreadsheet-files",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/spreadsheet-files/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4091,17 +3973,13 @@
       "nearMiss": null
     },
     "model-startup-finances": {
-      "canonicalSource": "library/skills/model-startup-finances",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/model-startup-finances/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4193,17 +4071,13 @@
       "nearMiss": null
     },
     "integrate-stripe-payments": {
-      "canonicalSource": "library/skills/integrate-stripe-payments",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/integrate-stripe-payments/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4427,17 +4301,13 @@
       "nearMiss": "Unrelated work without this technology or requested procedure."
     },
     "analyze-technology-impact": {
-      "canonicalSource": "library/skills/analyze-technology-impact",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/analyze-technology-impact/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4716,17 +4586,13 @@
       "nearMiss": null
     },
     "create-videos": {
-      "canonicalSource": "library/skills/create-videos",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/create-videos/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-03",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "docs/OPERATING-MODEL.md#skill-names"
       ],
@@ -4748,19 +4614,13 @@
       "nearMiss": null
     },
     "build-vscode-extensions": {
-      "canonicalSource": "library/skills/build-vscode-extensions",
-      "owner": "patstack",
+      "canonicalSource": "archive/removed-skills-2026-11-27/build-vscode-extensions/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "selection-tested",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
-      "requiredTools": [
-        "task-specific project tools; see source procedure"
-      ],
-      "lastReviewed": "2026-10-03",
+      "status": "archived",
+      "supportedClients": [],
+      "requiredTools": [],
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "reports/structure.json",
         "reports/six-recommendations-verification-2026-10-03.json"
@@ -4857,13 +4717,13 @@
       "nearMiss": null
     },
     "weekly-commit-recap": {
-      "canonicalSource": "library/skills/summarize-commits/references/modes/weekly-commit-recap/guide.md",
-      "owner": "summarize-commits",
+      "canonicalSource": "archive/removed-skills-2026-11-27/summarize-commits/references/modes/weekly-commit-recap/guide.md",
+      "owner": null,
       "scope": "optional",
       "status": "archived",
       "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json"
       ],
@@ -4871,17 +4731,13 @@
       "nearMiss": null
     },
     "summarize-commits": {
-      "canonicalSource": "library/skills/summarize-commits",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/summarize-commits/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"
@@ -5654,17 +5510,13 @@
       "nearMiss": "Unrelated work, unsupported client tools, or a mode not authorized by the request."
     },
     "ralph-workflow": {
-      "canonicalSource": "library/skills/ralph-workflow",
-      "owner": "optional-library",
+      "canonicalSource": "archive/removed-skills-2026-11-27/ralph-workflow/entrypoint.md",
+      "owner": null,
       "scope": "optional",
-      "status": "structure-reviewed",
-      "supportedClients": [
-        "claude",
-        "codex",
-        "opencode"
-      ],
+      "status": "archived",
+      "supportedClients": [],
       "requiredTools": [],
-      "lastReviewed": "2026-11-09",
+      "lastReviewed": "2026-11-27",
       "evidence": [
         "catalog/consolidation-2026-11-09.json",
         "docs/SKILL-CONSOLIDATION.md"

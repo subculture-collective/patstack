@@ -196,7 +196,7 @@ Banners for profiles, directory listings, and marketplace pages. Often the first
 | Product Hunt gallery | 1270x760 | 5:3, up to 6 images |
 | G2 profile | 1280x720 | 16:9, product screenshots preferred |
 | GitHub social preview | 1280x640 | 2:1, shows in link cards |
-| App Store screenshots | Varies by device | See the ASO audit section of `improve-seo`'s seo-audit reference for full specs |
+| App Store screenshots | Varies by device | Check the store's current screenshot specifications |
 | Google Play feature graphic | 1024x500 | ~2:1, required for store listing |
 
 **Best practices:**

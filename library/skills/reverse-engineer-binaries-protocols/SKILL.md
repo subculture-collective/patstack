@@ -13,5 +13,3 @@ Identify the artifact and authorized analysis scope. Select binary inspection or
 - Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol documentation. Read [the procedure](references/modes/protocol-reverse-engineering/guide.md).
 
 Resource paths inside a mode are relative to that mode directory. Run its scripts from that directory or use absolute script paths, passing the target repository explicitly.
-
-Load [companion procedures](references/skill-routes.md) only when their stated condition applies.

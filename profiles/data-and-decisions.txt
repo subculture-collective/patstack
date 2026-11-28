@@ -1,13 +1,6 @@
 # Investigate evidence, analyze data, compare alternatives and communicate a decision.
-analyze-code-ownership
-analyze-technology-impact
 backtest-trading-strategies
-diagnose-reasoning
 evaluate-llm-behavior
-improve-conversion-rates
-model-startup-finances
 postgres
-present-data-findings
 research-with-sources
-spreadsheet-files
 verify-claims

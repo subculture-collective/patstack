@@ -29,9 +29,22 @@ class ConsolidationTests(unittest.TestCase):
                     router.resolve(ROOT, name, 'codex')
 
     def test_original_executables_and_binary_resources_survive_moves(self):
+        retired = json.loads((ROOT / 'catalog/retired-names.json').read_text())
+
+        def archived(relative):
+            # An owner removed later keeps its resources under its archive folder.
+            path = ROOT / relative
+            parts = Path(relative).parts
+            prefix = 2 if parts[0] == 'library' else 1
+            name = parts[prefix]
+            row = retired.get(name)
+            if path.exists() or not row or row.get('owner') is not None:
+                return path
+            return ROOT / Path(row['procedure']).parent / Path(*parts[prefix + 1:])
+
         for owner, row in LEDGER['owners'].items():
             for i, (old, former) in enumerate(row['formerOwners'].items()):
-                target = ROOT / row['source'] if i == 0 else (ROOT / row['procedures'][old]).parent
+                target = archived(row['source']) if i == 0 else archived(row['procedures'][old]).parent
                 updates = former.get('resourceUpdates', {})  # later, recorded edits to a moved resource
                 for relative, digest in former['resourceHashes'].items():
                     digest = updates.get(relative, {}).get('sha256', digest)
@@ -64,7 +77,7 @@ class ConsolidationTests(unittest.TestCase):
             for p in (ROOT / 'profiles').glob('*.txt'):
                 selected.update(selection(ROOT, [p.stem])[0])
             self.assertEqual(selected, set(names))
-            self.assertEqual(len(selected), 105)
+            self.assertEqual(len(selected), 70)
             core = selection(ROOT, [])[0]
             self.assertEqual(len(core), 11)
             self.assertIn('write-plainly', core)

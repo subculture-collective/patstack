@@ -18,5 +18,3 @@ Account operations require an authenticated Stripe connector, CLI or Dashboard.
 Keep invoice draft, finalized/open, sent, paid and void states distinct. Consult the actual [finalize](https://docs.stripe.com/api/invoices/finalize) and [send](https://docs.stripe.com/api/invoices/send) operations rather than assuming one performs both. Never create a real charge, refund, message or subscription change to test this skill.
 
 Product entitlement, pricing approval and application identity rules remain in the consuming project's guidance. Report missing access or unresolved operation state without switching to another credential owner.
-
-Load [companion procedures](references/skill-routes.md) only when their stated condition applies.

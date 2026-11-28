@@ -611,14 +611,16 @@
     "renamed": "2026-11-03"
   },
   "security-best-practices": {
-    "owner": "secure-web-code",
-    "procedure": "skills/secure-web-code/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/secure-web-code/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "security-ownership-map": {
-    "owner": "analyze-code-ownership",
-    "procedure": "skills/analyze-code-ownership/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-code-ownership/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "security-threat-model": {
     "owner": "threat-modeling",
@@ -681,9 +683,10 @@
     "renamed": "2026-11-03"
   },
   "ab-test-setup": {
-    "owner": "improve-conversion-rates",
-    "procedure": "library/skills/improve-conversion-rates/references/modes/split-test-planner/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/split-test-planner/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "adaptation-synthesis": {
     "owner": "analyze-and-adapt-stories",
@@ -741,9 +744,10 @@
     "renamed": "2026-11-03"
   },
   "cancel-ralph": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/modes/ralph-loop-stop/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-stop/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "cartography": {
     "owner": "map-codebase",
@@ -781,9 +785,10 @@
     "renamed": "2026-11-03"
   },
   "competitive-landscape": {
-    "owner": "research-market-positioning",
-    "procedure": "library/skills/research-market-positioning/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "competitor-alternatives": {
     "owner": "write-and-adapt-copy",
@@ -791,9 +796,10 @@
     "renamed": "2026-11-03"
   },
   "competitor-profiling": {
-    "owner": "research-market-positioning",
-    "procedure": "library/skills/research-market-positioning/references/modes/rival-dossier/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/rival-dossier/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "conlang": {
     "owner": "design-fictional-languages",
@@ -801,9 +807,10 @@
     "renamed": "2026-11-03"
   },
   "content-strategy": {
-    "owner": "plan-content-strategy",
-    "procedure": "library/skills/plan-content-strategy/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/plan-content-strategy/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "copywriting": {
     "owner": "write-and-adapt-copy",
@@ -826,24 +833,28 @@
     "renamed": "2026-11-03"
   },
   "cursor-sdk": {
-    "owner": "build-with-cursor-sdk",
-    "procedure": "library/skills/build-with-cursor-sdk/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-with-cursor-sdk/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "customer-research": {
-    "owner": "research-market-positioning",
-    "procedure": "library/skills/research-market-positioning/references/modes/customer-voice-miner/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/customer-voice-miner/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "customize-opencode": {
-    "owner": "configure-opencode",
-    "procedure": "library/skills/configure-opencode/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/configure-opencode/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "data-storytelling": {
-    "owner": "present-data-findings",
-    "procedure": "library/skills/present-data-findings/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/present-data-findings/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "deep-research": {
     "owner": "investigate-code",
@@ -861,14 +872,16 @@
     "renamed": "2026-11-03"
   },
   "develop-userscripts": {
-    "owner": "build-userscripts",
-    "procedure": "library/skills/build-userscripts/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-userscripts/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "develop-web-game": {
-    "owner": "build-web-games",
-    "procedure": "library/skills/build-web-games/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-web-games/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "dialogue": {
     "owner": "edit-fiction",
@@ -881,9 +894,10 @@
     "renamed": "2026-11-03"
   },
   "doc": {
-    "owner": "docx-files",
-    "procedure": "library/skills/docx-files/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/docx-files/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "drafting": {
     "owner": "develop-and-draft-fiction",
@@ -916,9 +930,10 @@
     "renamed": "2026-11-03"
   },
   "game-design-theory": {
-    "owner": "improve-game-design",
-    "procedure": "library/skills/improve-game-design/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-game-design/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "game-facilitator": {
     "owner": "run-rpg-sessions",
@@ -936,14 +951,16 @@
     "renamed": "2026-11-03"
   },
   "git-guardrails-claude-code": {
-    "owner": "claude-code-git-safety",
-    "procedure": "library/skills/claude-code-git-safety/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/claude-code-git-safety/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "good-thinking": {
-    "owner": "diagnose-reasoning",
-    "procedure": "library/skills/diagnose-reasoning/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/diagnose-reasoning/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "homelab-operations": {
     "owner": "manage-infrastructure",
@@ -996,9 +1013,10 @@
     "renamed": "2026-11-03"
   },
   "karakeep": {
-    "owner": "karakeep-bookmarks",
-    "procedure": "library/skills/karakeep-bookmarks/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/karakeep-bookmarks/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "kubernetes-development": {
     "owner": "manage-infrastructure",
@@ -1016,9 +1034,10 @@
     "renamed": "2026-11-03"
   },
   "lightweight-charts": {
-    "owner": "tradingview-lightweight-charts",
-    "procedure": "library/skills/tradingview-lightweight-charts/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/tradingview-lightweight-charts/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "list-builder": {
     "owner": "fictional-worldbuilding",
@@ -1041,14 +1060,16 @@
     "renamed": "2026-11-03"
   },
   "marketing-psychology": {
-    "owner": "improve-conversion-rates",
-    "procedure": "library/skills/improve-conversion-rates/references/modes/persuasion-levers/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/persuasion-levers/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "memory-forensics": {
-    "owner": "analyze-ram-dumps",
-    "procedure": "library/skills/analyze-ram-dumps/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-ram-dumps/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "multi-agent-workflows": {
     "owner": "coordinate-parallel-agents",
@@ -1071,14 +1092,16 @@
     "renamed": "2026-11-03"
   },
   "observe-and-tune": {
-    "owner": "check-and-tune-systems",
-    "procedure": "library/skills/check-and-tune-systems/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/check-and-tune-systems/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "obsidian-cli": {
-    "owner": "use-obsidian-cli",
-    "procedure": "library/skills/use-obsidian-cli/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/use-obsidian-cli/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "openai-docs": {
     "owner": "research-with-sources",
@@ -1091,29 +1114,34 @@
     "renamed": "2026-11-03"
   },
   "opentui": {
-    "owner": "build-opentui-apps",
-    "procedure": "library/skills/build-opentui-apps/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-opentui-apps/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "page-cro": {
-    "owner": "improve-conversion-rates",
-    "procedure": "library/skills/improve-conversion-rates/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "paid-ads": {
-    "owner": "plan-ad-campaigns",
-    "procedure": "library/skills/plan-ad-campaigns/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/plan-ad-campaigns/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "pci-compliance": {
-    "owner": "pci-dss-compliance",
-    "procedure": "library/skills/pci-dss-compliance/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/pci-dss-compliance/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "pdf": {
-    "owner": "pdf-files",
-    "procedure": "library/skills/pdf-files/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/pdf-files/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "plugin-creator": {
     "owner": "manage-skills-and-plugins",
@@ -1121,9 +1149,10 @@
     "renamed": "2026-11-03"
   },
   "pptx-generator": {
-    "owner": "slide-decks",
-    "procedure": "library/skills/slide-decks/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/slide-decks/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "pr-review-canvas": {
     "owner": "review-code-changes",
@@ -1131,9 +1160,10 @@
     "renamed": "2026-11-03"
   },
   "presentation-design": {
-    "owner": "slide-decks",
-    "procedure": "library/skills/slide-decks/references/modes/slide-story-design/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/slide-decks/references/modes/slide-story-design/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "prose-style": {
     "owner": "edit-fiction",
@@ -1146,9 +1176,10 @@
     "renamed": "2026-11-03"
   },
   "ralph-loop-help": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/base-workflow.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/base-workflow.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "react-native-pro": {
     "owner": "react-native-expo",
@@ -1196,9 +1227,10 @@
     "renamed": "2026-11-03"
   },
   "revops": {
-    "owner": "manage-sales-pipeline",
-    "procedure": "library/skills/manage-sales-pipeline/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/manage-sales-pipeline/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "run-learning-retrospective": {
     "owner": "plan-and-teach-lessons",
@@ -1206,9 +1238,10 @@
     "renamed": "2026-11-03"
   },
   "sales-enablement": {
-    "owner": "create-sales-materials",
-    "procedure": "library/skills/create-sales-materials/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/create-sales-materials/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "scaffold-exercises": {
     "owner": "plan-and-teach-lessons",
@@ -1216,9 +1249,10 @@
     "renamed": "2026-11-03"
   },
   "scheduled-tasks": {
-    "owner": "configure-opencode",
-    "procedure": "library/skills/configure-opencode/references/modes/opencode-cron/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/configure-opencode/references/modes/opencode-cron/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "screenshot": {
     "owner": "control-browser-and-desktop",
@@ -1236,9 +1270,10 @@
     "renamed": "2026-11-03"
   },
   "seo-pro": {
-    "owner": "improve-seo",
-    "procedure": "library/skills/improve-seo/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-seo/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "setup-matt-pocock-skills": {
     "owner": "manage-roadmaps-and-issues",
@@ -1276,14 +1311,16 @@
     "renamed": "2026-11-03"
   },
   "spreadsheet": {
-    "owner": "spreadsheet-files",
-    "procedure": "library/skills/spreadsheet-files/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/spreadsheet-files/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "startup-finance": {
-    "owner": "model-startup-finances",
-    "procedure": "library/skills/model-startup-finances/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/model-startup-finances/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "statistical-distance": {
     "owner": "edit-fiction",
@@ -1311,9 +1348,10 @@
     "renamed": "2026-11-03"
   },
   "stripe-integration": {
-    "owner": "integrate-stripe-payments",
-    "procedure": "library/skills/integrate-stripe-payments/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/integrate-stripe-payments/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "summarization": {
     "owner": "write-and-revise-nonfiction",
@@ -1356,9 +1394,10 @@
     "renamed": "2026-11-03"
   },
   "technology-impact": {
-    "owner": "analyze-technology-impact",
-    "procedure": "library/skills/analyze-technology-impact/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-technology-impact/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "temporal-python-testing": {
     "owner": "temporal-workflows",
@@ -1396,9 +1435,10 @@
     "renamed": "2026-11-03"
   },
   "video": {
-    "owner": "create-videos",
-    "procedure": "library/skills/create-videos/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/create-videos/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "voice-analysis": {
     "owner": "build-writing-voice-guide",
@@ -1406,9 +1446,10 @@
     "renamed": "2026-11-03"
   },
   "vscode-extension-development": {
-    "owner": "build-vscode-extensions",
-    "procedure": "library/skills/build-vscode-extensions/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-vscode-extensions/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "wayfinder": {
     "owner": "plan-and-implement-changes",
@@ -1421,14 +1462,16 @@
     "renamed": "2026-11-03"
   },
   "weekly-review": {
-    "owner": "summarize-commits",
-    "procedure": "library/skills/summarize-commits/references/modes/weekly-commit-recap/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/summarize-commits/references/modes/weekly-commit-recap/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "what-did-i-get-done": {
-    "owner": "summarize-commits",
-    "procedure": "library/skills/summarize-commits/SKILL.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/summarize-commits/entrypoint.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "why": {
     "owner": "investigate-code",
@@ -1671,8 +1714,9 @@
     "procedure": "skills/manage-git-and-prs/references/modes/worktree-lanes/guide.md"
   },
   "weekly-commit-recap": {
-    "owner": "summarize-commits",
-    "procedure": "library/skills/summarize-commits/references/modes/weekly-commit-recap/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/summarize-commits/references/modes/weekly-commit-recap/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "sandbox-desktop": {
     "owner": "control-browser-and-desktop",
@@ -1760,8 +1804,9 @@
     "reason": "Blacktower retired 2026-11-14"
   },
   "opencode-cron": {
-    "owner": "configure-opencode",
-    "procedure": "library/skills/configure-opencode/references/modes/opencode-cron/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/configure-opencode/references/modes/opencode-cron/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "codex-skill-fetch": {
     "owner": "manage-skills-and-plugins",
@@ -1776,16 +1821,19 @@
     "procedure": "library/skills/manage-skills-and-plugins/references/modes/cursor-plugin-forge/guide.md"
   },
   "ralph-loop-explainer": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/base-workflow.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/base-workflow.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "ralph-loop-start": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/modes/ralph-loop-start/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-start/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "ralph-loop-stop": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/modes/ralph-loop-stop/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-stop/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "context-recall": {
     "owner": "handoff-and-recall-work",
@@ -1904,24 +1952,29 @@
     "procedure": "shared/prepare-product-launch/references/modes/launch-runway/guide.md"
   },
   "customer-voice-miner": {
-    "owner": "research-market-positioning",
-    "procedure": "library/skills/research-market-positioning/references/modes/customer-voice-miner/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/customer-voice-miner/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "rival-dossier": {
-    "owner": "research-market-positioning",
-    "procedure": "library/skills/research-market-positioning/references/modes/rival-dossier/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/references/modes/rival-dossier/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "persuasion-levers": {
-    "owner": "improve-conversion-rates",
-    "procedure": "library/skills/improve-conversion-rates/references/modes/persuasion-levers/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/persuasion-levers/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "split-test-planner": {
-    "owner": "improve-conversion-rates",
-    "procedure": "library/skills/improve-conversion-rates/references/modes/split-test-planner/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/references/modes/split-test-planner/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "slide-story-design": {
-    "owner": "slide-decks",
-    "procedure": "library/skills/slide-decks/references/modes/slide-story-design/guide.md"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/slide-decks/references/modes/slide-story-design/guide.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "marketing-imagery": {
     "owner": "generate-and-edit-images",
@@ -2052,9 +2105,10 @@
     "reason": "Explicit user deletion"
   },
   "ralph-loop": {
-    "owner": "ralph-workflow",
-    "procedure": "library/skills/ralph-workflow/references/modes/ralph-loop-start/guide.md",
-    "renamed": "2026-11-03"
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/references/modes/ralph-loop-start/guide.md",
+    "renamed": "2026-11-03",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   },
   "agent-fanout-plan": {
     "owner": "coordinate-parallel-agents",
@@ -2101,8 +2155,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "bus-factor-map": {
-    "owner": "analyze-code-ownership",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "ci-medic": {
     "owner": "build-and-fix-ci",
@@ -2113,28 +2168,32 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "claude-git-guardrails": {
-    "owner": "claude-code-git-safety",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "cli-contract-smith": {
     "owner": "build-cli-tools",
     "reason": "plain-name rename, 2026-11-09"
   },
   "commit-recap": {
-    "owner": "summarize-commits",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "conlang-forge": {
     "owner": "design-fictional-languages",
     "reason": "plain-name rename, 2026-11-09"
   },
   "cursor-sdk-builder": {
-    "owner": "build-with-cursor-sdk",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "data-narrative": {
-    "owner": "present-data-findings",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "dep-upgrade-pilot": {
     "owner": "upgrade-major-versions",
@@ -2145,12 +2204,14 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "docx-editor": {
-    "owner": "docx-files",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "editorial-roadmap": {
-    "owner": "plan-content-strategy",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "eval-bench": {
     "owner": "evaluate-llm-behavior",
@@ -2169,8 +2230,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "game-fun-theory": {
-    "owner": "improve-game-design",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "git-surgery": {
     "owner": "manage-git-and-prs",
@@ -2181,16 +2243,18 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "landing-page-cro": {
-    "owner": "improve-conversion-rates",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "launch-dossier": {
     "owner": "prepare-product-launch",
     "reason": "plain-name rename, 2026-11-09"
   },
   "lead-pipeline-ops": {
-    "owner": "manage-sales-pipeline",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "lesson-workspace": {
     "owner": "plan-and-teach-lessons",
@@ -2201,8 +2265,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "market-position-map": {
-    "owner": "research-market-positioning",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "mcp-server-forge": {
     "owner": "build-mcp-servers",
@@ -2217,36 +2282,43 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "observe-tune-loop": {
-    "owner": "check-and-tune-systems",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "obsidian-cli-driver": {
-    "owner": "use-obsidian-cli",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "opencode-config-tuner": {
-    "owner": "configure-opencode",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "opentui-screens": {
-    "owner": "build-opentui-apps",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "page-copy-forge": {
     "owner": "write-and-adapt-copy",
     "reason": "plain-name rename, 2026-11-09"
   },
   "paid-media-plan": {
-    "owner": "plan-ad-campaigns",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "pci-scope-check": {
-    "owner": "pci-dss-compliance",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "pdf-render-check": {
-    "owner": "pdf-files",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "perf-hotpath-probe": {
     "owner": "improve-performance",
@@ -2257,8 +2329,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "pptx-forge": {
-    "owner": "slide-decks",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "primary-source-notes": {
     "owner": "research-with-sources",
@@ -2273,8 +2346,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "ram-dump-sleuth": {
-    "owner": "analyze-ram-dumps",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "raster-image-gen": {
     "owner": "generate-and-edit-images",
@@ -2317,8 +2391,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "runway-modeler": {
-    "owner": "model-startup-finances",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "rust-ownership-async": {
     "owner": "rust",
@@ -2329,28 +2404,32 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "sales-collateral": {
-    "owner": "create-sales-materials",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "scope-grill": {
     "owner": "define-requirements",
     "reason": "plain-name rename, 2026-11-09"
   },
   "search-rank-audit": {
-    "owner": "improve-seo",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "secret-rotation-flow": {
     "owner": "manage-deployment-secrets",
     "reason": "plain-name rename, 2026-11-09"
   },
   "secure-code-audit": {
-    "owner": "secure-web-code",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "sheet-wrangler": {
-    "owner": "spreadsheet-files",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "skill-forge": {
     "owner": "manage-skills-and-plugins",
@@ -2385,8 +2464,9 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "stripe-checkout-wiring": {
-    "owner": "integrate-stripe-payments",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "studio-brand-system": {
     "owner": "create-subcult-branding",
@@ -2405,44 +2485,51 @@
     "reason": "plain-name rename, 2026-11-09"
   },
   "tetrad-impact-lens": {
-    "owner": "analyze-technology-impact",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "thinking-audit": {
-    "owner": "diagnose-reasoning",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "ts-type-design": {
     "owner": "typescript",
     "reason": "plain-name rename, 2026-11-09"
   },
   "tv-candle-charts": {
-    "owner": "tradingview-lightweight-charts",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "ui-craft": {
     "owner": "style-web-ui",
     "reason": "plain-name rename, 2026-11-09"
   },
   "userscript-workshop": {
-    "owner": "build-userscripts",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "video-production-lab": {
-    "owner": "create-videos",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "voice-ledger": {
     "owner": "build-writing-voice-guide",
     "reason": "plain-name rename, 2026-11-09"
   },
   "vscode-extension-lab": {
-    "owner": "build-vscode-extensions",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "web-game-loop": {
-    "owner": "build-web-games",
-    "reason": "plain-name rename, 2026-11-09"
+    "owner": null,
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)",
+    "procedure": null
   },
   "world-bible": {
     "owner": "fictional-worldbuilding",
@@ -2465,5 +2552,180 @@
     "owner": null,
     "procedure": "archive/removed-skills-2026-11-14/blacktower/entrypoint.md",
     "reason": "Blacktower retired 2026-11-14"
+  },
+  "docx-files": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/docx-files/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "pdf-files": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/pdf-files/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "spreadsheet-files": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/spreadsheet-files/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "slide-decks": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/slide-decks/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "summarize-commits": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/summarize-commits/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "analyze-code-ownership": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-code-ownership/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "analyze-technology-impact": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-technology-impact/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "diagnose-reasoning": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/diagnose-reasoning/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "claude-code-git-safety": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/claude-code-git-safety/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "build-with-cursor-sdk": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-with-cursor-sdk/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "ralph-workflow": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/ralph-workflow/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "improve-seo": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-seo/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "plan-ad-campaigns": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/plan-ad-campaigns/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "create-sales-materials": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/create-sales-materials/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "manage-sales-pipeline": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/manage-sales-pipeline/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "research-market-positioning": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/research-market-positioning/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "improve-conversion-rates": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-conversion-rates/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "model-startup-finances": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/model-startup-finances/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "plan-content-strategy": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/plan-content-strategy/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "present-data-findings": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/present-data-findings/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "build-userscripts": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-userscripts/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "build-vscode-extensions": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-vscode-extensions/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "build-web-games": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-web-games/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "improve-game-design": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/improve-game-design/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "create-videos": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/create-videos/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "analyze-ram-dumps": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/analyze-ram-dumps/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "secure-web-code": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/secure-web-code/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "integrate-stripe-payments": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/integrate-stripe-payments/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "pci-dss-compliance": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/pci-dss-compliance/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "use-obsidian-cli": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/use-obsidian-cli/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "karakeep-bookmarks": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/karakeep-bookmarks/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "check-and-tune-systems": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/check-and-tune-systems/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "configure-opencode": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/configure-opencode/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "build-opentui-apps": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/build-opentui-apps/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
+  },
+  "tradingview-lightweight-charts": {
+    "owner": null,
+    "procedure": "archive/removed-skills-2026-11-27/tradingview-lightweight-charts/entrypoint.md",
+    "reason": "Unused skill removed at the owner's request 2026-11-27 (docs/SKILL-PRUNING-PLAN.md)"
   }
 }

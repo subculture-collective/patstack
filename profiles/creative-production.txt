@@ -1,10 +1,8 @@
 # Plan and produce visual, audio, video or slide material with a coherent voice and delivery format.
 build-writing-voice-guide
-create-videos
 describe-artist-sound
 diagnose-song-lyrics
 generate-and-edit-images
-slide-decks
 style-web-ui
 write-and-adapt-copy
 write-and-revise-nonfiction

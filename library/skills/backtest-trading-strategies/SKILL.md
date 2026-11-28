@@ -22,5 +22,3 @@ Build or review trading-strategy backtests. Use references for data bias, execut
 ## Resources
 
 - `references/full-guide.md` — detailed guidance.
-
-Load [companion procedures](references/skill-routes.md) only when their stated condition applies.

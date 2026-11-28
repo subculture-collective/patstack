@@ -4,5 +4,4 @@ Load a companion only under its stated condition. Current authorization and clie
 
 | Skill | Relationship | When to load it |
 |---|---|---|
-| `create-videos` | optional | When the requested marketing asset is video rather than a still. |
 | `create-subcult-branding` | optional | When SUBCULT marketing art must follow the Studio brand system. |

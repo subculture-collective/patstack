@@ -4,6 +4,4 @@ Load a companion only under its stated condition. Current authorization and clie
 
 | Skill | Relationship | When to load it |
 |---|---|---|
-| `secure-web-code` | optional | When a modeled threat needs line-level confirmation in Python, JavaScript/TypeScript or Go web code. |
 | `map-codebase` | optional | When repository structure is unknown. |
-| `analyze-code-ownership` | optional | When the user also asks who owns the sensitive code the model identifies. |

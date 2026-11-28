@@ -1,16 +1,8 @@
 # Find and check sources, develop an argument, write or revise, and produce documents.
-analyze-technology-impact
 build-writing-voice-guide
 define-requirements
-diagnose-reasoning
-docx-files
 investigate-code
-pdf-files
-plan-content-strategy
-present-data-findings
 research-with-sources
-slide-decks
-spreadsheet-files
 verify-claims
 write-and-adapt-copy
 write-and-revise-nonfiction

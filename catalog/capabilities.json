@@ -194,8 +194,8 @@
   {
     "original": "develop-userscripts",
     "owner": "build-userscripts",
-    "kind": "retained",
-    "path": "library/skills/build-userscripts/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/build-userscripts/entrypoint.md"
   },
   {
     "original": "diagnose-crash",
@@ -290,8 +290,8 @@
   {
     "original": "lightweight-charts",
     "owner": "tradingview-lightweight-charts",
-    "kind": "retained",
-    "path": "library/skills/tradingview-lightweight-charts/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/tradingview-lightweight-charts/entrypoint.md"
   },
   {
     "original": "llm-evaluation",
@@ -350,8 +350,8 @@
   {
     "original": "opentui",
     "owner": "build-opentui-apps",
-    "kind": "retained",
-    "path": "library/skills/build-opentui-apps/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/build-opentui-apps/entrypoint.md"
   },
   {
     "original": "performance-investigation",
@@ -506,14 +506,14 @@
   {
     "original": "security-best-practices",
     "owner": "secure-web-code",
-    "kind": "retained",
-    "path": "skills/secure-web-code/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/secure-web-code/entrypoint.md"
   },
   {
     "original": "security-ownership-map",
     "owner": "analyze-code-ownership",
-    "kind": "retained",
-    "path": "skills/analyze-code-ownership/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/analyze-code-ownership/entrypoint.md"
   },
   {
     "original": "security-threat-model",
@@ -656,8 +656,8 @@
   {
     "original": "vscode-extension-development",
     "owner": "build-vscode-extensions",
-    "kind": "retained",
-    "path": "library/skills/build-vscode-extensions/SKILL.md"
+    "kind": "archived",
+    "path": "archive/removed-skills-2026-11-27/build-vscode-extensions/entrypoint.md"
   },
   {
     "original": "wcag-audit-patterns",

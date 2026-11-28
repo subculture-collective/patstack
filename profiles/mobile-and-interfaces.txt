@@ -1,14 +1,8 @@
 # Build and test mobile, terminal, editor, browser and interactive interfaces.
 build-and-fix-auth
-build-opentui-apps
-build-userscripts
-build-vscode-extensions
-build-web-games
 control-browser-and-desktop
-improve-game-design
 react-and-nextjs
 react-native-expo
 style-web-ui
-tradingview-lightweight-charts
 typescript
 verify-implementation

@@ -1,5 +1,4 @@
 # Reproduce a failure, inspect code/runtime evidence, repair it and prove the result.
-analyze-ram-dumps
 build-and-fix-observability
 clean-up-test-suites
 design-architecture

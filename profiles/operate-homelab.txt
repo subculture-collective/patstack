@@ -1,13 +1,9 @@
 # Operate services and personal tools, investigate incidents, change infrastructure and verify recovery.
 build-and-fix-observability
-check-and-tune-systems
-configure-opencode
 control-browser-and-desktop
 define-requirements
-karakeep-bookmarks
 manage-deployment-secrets
 manage-infrastructure
 manage-roadmaps-and-issues
 manage-super-productivity
 threat-modeling
-use-obsidian-cli

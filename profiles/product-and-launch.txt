@@ -1,18 +1,8 @@
 # Research a market, choose positioning, prepare brand/product copy, refine the interface and plan a launch.
 build-writing-voice-guide
-create-sales-materials
 diagnose-and-generate-names
-improve-conversion-rates
-improve-seo
-manage-sales-pipeline
 manage-stripe-account
-model-startup-finances
-plan-ad-campaigns
-plan-content-strategy
 prepare-product-launch
-present-data-findings
-research-market-positioning
-slide-decks
 style-web-ui
 verify-claims
 write-and-adapt-copy

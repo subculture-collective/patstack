@@ -194,3 +194,23 @@ Phase 2 runs. Adopt it only if it beats the current setup on those tasks.
    already in `build-and-ship` join it. The global instructions now carry a
    generated index of every skill outside core by task set (Phase 4, adopted
    without the comparison run).
+7. On 2026-11-27 the owner removed 35 skills with little or no recorded use
+   (counted from Kvant's Codex sessions since 2026-09-01 and Claude Code
+   sessions from October and November). They are archived under
+   `archive/removed-skills-2026-11-27/` with retired-name records and can be
+   restored from there. Kept at the owner's request: `describe-artist-sound`,
+   `diagnose-song-lyrics`, `backtest-trading-strategies` and
+   `manage-super-productivity`. Removed: `docx-files`, `pdf-files`,
+   `spreadsheet-files`, `slide-decks`, `summarize-commits`,
+   `analyze-code-ownership`, `analyze-technology-impact`,
+   `diagnose-reasoning`, `claude-code-git-safety`, `build-with-cursor-sdk`,
+   `ralph-workflow`, `improve-seo`, `plan-ad-campaigns`,
+   `create-sales-materials`, `manage-sales-pipeline`,
+   `research-market-positioning`, `improve-conversion-rates`,
+   `model-startup-finances`, `plan-content-strategy`,
+   `present-data-findings`, `build-userscripts`, `build-vscode-extensions`,
+   `build-web-games`, `improve-game-design`, `create-videos`,
+   `analyze-ram-dumps`, `secure-web-code`, `integrate-stripe-payments`,
+   `pci-dss-compliance`, `use-obsidian-cli`, `karakeep-bookmarks`,
+   `check-and-tune-systems`, `configure-opencode`, `build-opentui-apps` and
+   `tradingview-lightweight-charts`. Selectable skills drop from 105 to 70.

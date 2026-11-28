@@ -63,7 +63,7 @@ Copy editing isn't just for new content. Existing pages and posts decay over tim
 - **Stats or data** are more than 12 months old
 - **Product has changed** — features, pricing, or positioning no longer match
 - **Competitors updated** their version of the same content
-- **AI search visibility** matters — outdated content gets cited less (see `improve-seo`)
+- **AI search visibility** matters — outdated content gets cited less
 
 ## Content Refresh Checklist
 

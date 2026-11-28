@@ -42,16 +42,13 @@ Fleet rules for Git, PRs, issues, CI and secrets, plus requirements, architectur
 
 Build and configure agents, MCP servers, CLIs, retrieval, evaluations and development environments.
 
-18 additions; 29 selected in total.
+14 additions; 25 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-cli-tools`](../skills/build-cli-tools/SKILL.md) | Use when designing or building a command-line tool: argument parsing, subcommands, completions, prompts, exit codes, or agent-safe noninteractive use. Not for shell scripts; use bash-scripts. |
 | [`build-mcp-servers`](../skills/build-mcp-servers/SKILL.md) | Use when building or extending an MCP server in Go, TypeScript or Python: tool contracts, transports, errors, evaluation harnesses. Not for client registration; use fix-mcp-connections. |
 | [`build-rag-pipelines`](../skills/build-rag-pipelines/SKILL.md) | Use when building or tuning retrieval for LLM answers: ingestion and chunking, vector, keyword or hybrid search, reranking, citations, retrieval evaluation. |
-| [`build-with-cursor-sdk`](../library/skills/build-with-cursor-sdk/SKILL.md) | Cursor SDK (`@cursor/sdk`): write scripts, CI jobs or services that run Cursor agents programmatically, pick local or cloud runtime, or handle streaming and errors. Not for using the Cursor IDE. |
-| [`claude-code-git-safety`](../library/skills/claude-code-git-safety/SKILL.md) | Claude Code git guardrails: install a PreToolUse hook that blocks git push, reset --hard, clean -f, branch -D and similar commands. Claude Code only. |
-| [`configure-opencode`](../library/skills/configure-opencode/SKILL.md) | Configure OpenCode agents, skills, plugins, MCP, permissions or its supported scheduler. |
 | [`coordinate-parallel-agents`](../library/skills/coordinate-parallel-agents/SKILL.md) | Coordinate authorized parallel agent work or candidate comparisons. |
 | [`evaluate-llm-behavior`](../skills/evaluate-llm-behavior/SKILL.md) | Use when measuring LLM or prompt behavior: eval datasets, baselines, task metrics, LLM-as-judge rubrics, regression comparisons. Not for retrieval quality; use build-rag-pipelines. |
 | [`fix-mcp-connections`](../skills/fix-mcp-connections/SKILL.md) | Use when an MCP server fails to register, connect, initialize, list tools, authenticate or reload in Codex, Claude Code or OpenCode. Not for building a new server (build-mcp-servers). |
@@ -59,7 +56,6 @@ Build and configure agents, MCP servers, CLIs, retrieval, evaluations and develo
 | [`improve-workflow-from-sessions`](../library/skills/improve-workflow-from-sessions/SKILL.md) | Review recent sessions for durable working preferences and repeated friction, then propose or author the requested workflow improvement. |
 | [`manage-infrastructure`](../library/skills/manage-infrastructure/SKILL.md) | Operate homelab services or use the matching infrastructure, repository-administration or host-runtime runbook. |
 | [`manage-skills-and-plugins`](../library/skills/manage-skills-and-plugins/SKILL.md) | Create or evaluate agent skills, install an explicitly requested unmanaged skill, or scaffold a Codex or Cursor plugin. |
-| [`ralph-workflow`](../library/skills/ralph-workflow/SKILL.md) | Explain, start or stop a Ralph iteration loop when explicitly requested and supported by the current client. |
 | [`research-with-sources`](../library/skills/research-with-sources/SKILL.md) | Research a question through quick web lookup, cited primary-source investigation, official OpenAI docs or a supplied ebook collection. |
 | [`review-code-changes`](../skills/review-code-changes/SKILL.md) | Review a working-tree, branch, commit or PR diff for defects, downstream impact or a requested review walkthrough. |
 | [`typescript`](../skills/typescript/SKILL.md) | Use for TypeScript type design, tsconfig and module settings, or JS-to-TS work; on request, shoehorn test migration or dependency-cruiser deep modules. Not for React (react-and-nextjs) or choosing module boundaries (design-architecture). |
@@ -69,7 +65,7 @@ Build and configure agents, MCP servers, CLIs, retrieval, evaluations and develo
 
 Take a feature from understanding and design through implementation, review, tests and a PR.
 
-32 additions; 43 selected in total.
+28 additions; 39 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -81,11 +77,9 @@ Take a feature from understanding and design through implementation, review, tes
 | [`golang`](../skills/golang/SKILL.md) | Use when writing, testing or profiling Go code: goroutines and channels, interfaces, generics, error handling, project layout, gRPC. Not for MCP server design; use build-mcp-servers. |
 | [`hillclimb`](../skills/hillclimb/SKILL.md) | Improve work in scored rounds until it reaches a target: a panel of models from three providers scores it out of 10 (UI, design, copy, code), or a program measures it (eval, test pass count, size, time). Use for "council", "hill climb" or "keep going until it scores 9/10". Not for a one-off review (review-code-changes). |
 | [`improve-performance`](../skills/improve-performance/SKILL.md) | Use when latency, CPU, memory, throughput or build time regressed or must improve: reproduce, profile, change one factor, re-measure. Not for functional bugs (fix-bugs). |
-| [`integrate-stripe-payments`](../library/skills/integrate-stripe-payments/SKILL.md) | Stripe integration code: Checkout, Payment Intents, subscriptions, customer portal and signed webhooks. Use when adding or fixing Stripe payment flows in an app. Not for account operations; use manage-stripe-account. |
 | [`investigate-code`](../library/skills/investigate-code/SKILL.md) | Investigate a codebase, explain a flow or design decision, or inspect a lockfile-pinned dependency implementation. |
 | [`manage-infrastructure`](../library/skills/manage-infrastructure/SKILL.md) | Operate homelab services or use the matching infrastructure, repository-administration or host-runtime runbook. |
 | [`map-codebase`](../skills/map-codebase/SKILL.md) | Orient in a repository or create and incrementally refresh its codemaps when requested. |
-| [`pci-dss-compliance`](../library/skills/pci-dss-compliance/SKILL.md) | PCI DSS work for card payment systems: scope reduction, tokenization, cardholder data handling, segmentation and audit evidence. Use when building or reviewing payment flows. |
 | [`plan-and-implement-changes`](../skills/plan-and-implement-changes/SKILL.md) | Plan or execute a feature, specification, migration or multi-session implementation sequence. |
 | [`postgres`](../skills/postgres/SKILL.md) | Diagnose PostgreSQL queries, locks and indexes, or plan and apply requested schema migrations and backfills. |
 | [`privacy-controls`](../skills/privacy-controls/SKILL.md) | Use when building personal-data controls: consent, retention, deletion, export and portability, data-subject requests, audit trails. Not legal advice, and not for secrets or auth. |
@@ -95,8 +89,6 @@ Take a feature from understanding and design through implementation, review, tes
 | [`research-with-sources`](../library/skills/research-with-sources/SKILL.md) | Research a question through quick web lookup, cited primary-source investigation, official OpenAI docs or a supplied ebook collection. |
 | [`review-code-changes`](../skills/review-code-changes/SKILL.md) | Review a working-tree, branch, commit or PR diff for defects, downstream impact or a requested review walkthrough. |
 | [`rust`](../skills/rust/SKILL.md) | Use for Rust code: ownership, lifetimes and smart pointers, async/Tokio and cancellation, concurrency, error handling, within the existing crate design. |
-| [`secure-web-code`](../skills/secure-web-code/SKILL.md) | Use only when asked for a security review or secure-by-default code in Python, JavaScript/TypeScript or Go web stacks. Not for general code review or threat models. |
-| [`summarize-commits`](../library/skills/summarize-commits/SKILL.md) | Summarize authored commits for a requested date range as a short status update or weekly review. |
 | [`temporal-workflows`](../library/skills/temporal-workflows/SKILL.md) | Design durable Temporal workflows and verify Python replay, timers, activities and determinism. |
 | [`test-driven-development`](../skills/test-driven-development/SKILL.md) | Use when asked for test-first work: red-green-refactor in vertical slices, test boundaries, mocks only at system edges. Not for pruning an existing suite (clean-up-test-suites). |
 | [`threat-modeling`](../skills/threat-modeling/SKILL.md) | Use only when asked to threat-model a repository or system: assets, trust boundaries, STRIDE, attack trees, prioritized mitigations. Not for line-level code review. |
@@ -110,16 +102,14 @@ Take a feature from understanding and design through implementation, review, tes
 
 Plan and produce visual, audio, video or slide material with a coherent voice and delivery format.
 
-8 additions; 19 selected in total.
+6 additions; 17 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-writing-voice-guide`](../shared/build-writing-voice-guide/SKILL.md) | Extract or maintain a personal or product writing-voice guide from real source samples. |
-| [`create-videos`](../library/skills/create-videos/SKILL.md) | Video production: create or generate video with AI tools (Veo, Runway, Kling, HeyGen, Synthesia) or code (Remotion, Hyperframes). Not for deciding what to post; use the social-post-craft mode of write-and-adapt-copy. |
 | [`describe-artist-sound`](../library/skills/describe-artist-sound/SKILL.md) | Artist sound description without names. Use to extract an artist's or band's sonic traits into vocabulary for AI music prompts, music writing or creative recombination. |
 | [`diagnose-song-lyrics`](../library/skills/diagnose-song-lyrics/SKILL.md) | Lyric diagnosis across prosody, rhyme, meaning, register, sound and structure. Use when human or AI-written lyrics feel flat, cliched, awkward or mismatched. |
 | [`generate-and-edit-images`](../library/skills/generate-and-edit-images/SKILL.md) | Generate or edit raster images, prepare marketing graphics or package an explicitly requested animated pet. |
-| [`slide-decks`](../library/skills/slide-decks/SKILL.md) | Design, create, revise or inspect a presentation, including PowerPoint files and slide narrative. |
 | [`write-and-adapt-copy`](../library/skills/write-and-adapt-copy/SKILL.md) | Write or adapt requested marketing pages, social posts, email sequences, internal updates, book blurbs or comparison copy. |
 | [`write-and-revise-nonfiction`](../library/skills/write-and-revise-nonfiction/SKILL.md) | Develop or revise nonfiction, technical documentation, summaries or spoken adaptations from the supplied material. |
 
@@ -127,32 +117,24 @@ Plan and produce visual, audio, video or slide material with a coherent voice an
 
 Investigate evidence, analyze data, compare alternatives and communicate a decision.
 
-12 additions; 23 selected in total.
+5 additions; 16 selected in total.
 
 | Skill | Purpose |
 |---|---|
-| [`analyze-code-ownership`](../skills/analyze-code-ownership/SKILL.md) | Use only when asked for security ownership or bus-factor analysis from Git history: orphaned sensitive code, CODEOWNERS reality checks, ownership clusters. |
-| [`analyze-technology-impact`](../library/skills/analyze-technology-impact/SKILL.md) | Technology impact: analyze a technology's societal effects with McLuhan's tetrad when evaluating adoption, policy or a new tool. Not for vendor or cost comparisons. |
 | [`backtest-trading-strategies`](../library/skills/backtest-trading-strategies/SKILL.md) | Trading backtests: build or review a strategy backtester, avoid look-ahead and survivorship bias, model transaction costs, and run walk-forward validation. |
-| [`diagnose-reasoning`](../library/skills/diagnose-reasoning/SKILL.md) | Thinking audit: diagnose a stuck or distorted reasoning process by checking cognitive orientation and the balance of thinking operations. |
 | [`evaluate-llm-behavior`](../skills/evaluate-llm-behavior/SKILL.md) | Use when measuring LLM or prompt behavior: eval datasets, baselines, task metrics, LLM-as-judge rubrics, regression comparisons. Not for retrieval quality; use build-rag-pipelines. |
-| [`improve-conversion-rates`](../library/skills/improve-conversion-rates/SKILL.md) | Analyze a marketing page or plan a conversion experiment and its behavioral hypothesis. |
-| [`model-startup-finances`](../library/skills/model-startup-finances/SKILL.md) | Startup finance: financial models, burn and runway, fundraising scenarios, TAM/SAM/SOM sizing, SaaS metrics dashboards. Use when modeling a startup's numbers. Not for accounting close. |
 | [`postgres`](../skills/postgres/SKILL.md) | Diagnose PostgreSQL queries, locks and indexes, or plan and apply requested schema migrations and backfills. |
-| [`present-data-findings`](../library/skills/present-data-findings/SKILL.md) | Data narrative: turn analysis results into a stakeholder report or presentation with context, chosen charts and a clear recommendation. |
 | [`research-with-sources`](../library/skills/research-with-sources/SKILL.md) | Research a question through quick web lookup, cited primary-source investigation, official OpenAI docs or a supplied ebook collection. |
-| [`spreadsheet-files`](../library/skills/spreadsheet-files/SKILL.md) | Create, edit, analyze or format .xlsx, .csv or .tsv with openpyxl and pandas while preserving formulas and formatting; render via LibreOffice for checks. Use for spreadsheet file work. |
 | [`verify-claims`](../library/skills/verify-claims/SKILL.md) | Check claims in generated text or a public narrative against cited sources as a separate verification pass. |
 
 ## diagnose-and-repair
 
 Reproduce a failure, inspect code/runtime evidence, repair it and prove the result.
 
-12 additions; 23 selected in total.
+11 additions; 22 selected in total.
 
 | Skill | Purpose |
 |---|---|
-| [`analyze-ram-dumps`](../library/skills/analyze-ram-dumps/SKILL.md) | Memory forensics on RAM captures: acquisition, Volatility 3 process and network analysis, artifact extraction and malware triage. Use during incident response or dump analysis. |
 | [`build-and-fix-observability`](../skills/build-and-fix-observability/SKILL.md) | Use when adding or fixing metrics, traces, dashboards, alerts or SLOs: Prometheus, Grafana, OpenTelemetry, Jaeger/Tempo, error budgets. Not for profiling slow code (improve-performance). |
 | [`clean-up-test-suites`](../skills/clean-up-test-suites/SKILL.md) | Use when a test suite is oversized, slow, flaky or brittle: baseline it, delete obsolete tests with evidence, reshape around contracts. Not for test-first work (test-driven-development). |
 | [`fix-bugs`](../skills/fix-bugs/SKILL.md) | Use when a bug or reproducible failing test needs a root cause: reproduce, isolate one variable at a time, verify the fix; also recurring-failure postmortems. A red CI check starts in build-and-fix-ci; slowness goes to improve-performance. |
@@ -202,20 +184,14 @@ Plan learning, study examples, tutor, build exercises and review progress.
 
 Build and test mobile, terminal, editor, browser and interactive interfaces.
 
-12 additions; 23 selected in total.
+6 additions; 17 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-and-fix-auth`](../skills/build-and-fix-auth/SKILL.md) | Use when implementing or debugging login, sessions, JWT or refresh tokens, OAuth2/OIDC, RBAC, or object-level access checks. Not for secret storage (manage-deployment-secrets) or broad security audits. |
-| [`build-opentui-apps`](../library/skills/build-opentui-apps/SKILL.md) | OpenTUI terminal UI code: renderer lifecycle, layout, keyboard input, components, testing, and React or Solid bindings. Not for other TUI frameworks. |
-| [`build-userscripts`](../library/skills/build-userscripts/SKILL.md) | Userscripts: build or debug browser userscripts, covering page lifecycle, injection, manager permissions and update behavior. Not for full browser extensions. |
-| [`build-vscode-extensions`](../library/skills/build-vscode-extensions/SKILL.md) | VS Code extensions: commands, menus, contribution points, when-clause visibility and localized user-facing strings. |
-| [`build-web-games`](../library/skills/build-web-games/SKILL.md) | Web game loop: build or iterate on an HTML/JS canvas game, running a Playwright action-and-screenshot check with render_game_to_text after each small change. |
 | [`control-browser-and-desktop`](../skills/control-browser-and-desktop/SKILL.md) | Operate a permitted browser or isolated desktop, or capture a requested host screenshot using the current client tools. |
-| [`improve-game-design`](../library/skills/improve-game-design/SKILL.md) | Game design theory: apply MDA, player psychology, balance and progression principles to explain or improve why a game is fun. Not for building the game (build-web-games). |
 | [`react-and-nextjs`](../skills/react-and-nextjs/SKILL.md) | Use for React or Next.js code: component APIs, server/client boundaries, state and data loading, rerenders, bundle size. Not for visual design direction (style-web-ui). |
 | [`react-native-expo`](../library/skills/react-native-expo/SKILL.md) | Use for React Native or Expo work: navigation, native modules, offline sync, list and animation performance, mobile styling. Not for web React (react-and-nextjs). |
-| [`tradingview-lightweight-charts`](../library/skills/tradingview-lightweight-charts/SKILL.md) | TradingView Lightweight Charts v5 code: series, time and price scales, realtime updates, markers, panes, plugins and primitives, React or Vue wrappers. Not for other chart libraries. |
 | [`typescript`](../skills/typescript/SKILL.md) | Use for TypeScript type design, tsconfig and module settings, or JS-to-TS work; on request, shoehorn test migration or dependency-cruiser deep modules. Not for React (react-and-nextjs) or choosing module boundaries (design-architecture). |
 | [`verify-implementation`](../skills/verify-implementation/SKILL.md) | Verify an implementation, assess repository readiness, or create and maintain a project-specific verification workflow. |
 
@@ -223,42 +199,28 @@ Build and test mobile, terminal, editor, browser and interactive interfaces.
 
 Operate services and personal tools, investigate incidents, change infrastructure and verify recovery.
 
-9 additions; 20 selected in total.
+5 additions; 16 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-and-fix-observability`](../skills/build-and-fix-observability/SKILL.md) | Use when adding or fixing metrics, traces, dashboards, alerts or SLOs: Prometheus, Grafana, OpenTelemetry, Jaeger/Tempo, error budgets. Not for profiling slow code (improve-performance). |
-| [`check-and-tune-systems`](../library/skills/check-and-tune-systems/SKILL.md) | Observation loop for a running system: check recent activity, output quality and goal fit, then make surgical fixes. Use for "observe", "tune", or recurring health checks. |
-| [`configure-opencode`](../library/skills/configure-opencode/SKILL.md) | Configure OpenCode agents, skills, plugins, MCP, permissions or its supported scheduler. |
 | [`control-browser-and-desktop`](../skills/control-browser-and-desktop/SKILL.md) | Operate a permitted browser or isolated desktop, or capture a requested host screenshot using the current client tools. |
-| [`karakeep-bookmarks`](../library/skills/karakeep-bookmarks/SKILL.md) | Karakeep bookmark manager through its CLI or API: add, search and tag bookmarks, manage lists, highlights and rules. Requires KARAKEEP_API_KEY and the server address. |
 | [`manage-infrastructure`](../library/skills/manage-infrastructure/SKILL.md) | Operate homelab services or use the matching infrastructure, repository-administration or host-runtime runbook. |
 | [`manage-super-productivity`](../library/skills/manage-super-productivity/SKILL.md) | Plan tasks and routines or diagnose the Super Productivity MCP and plugin bridge. |
 | [`threat-modeling`](../skills/threat-modeling/SKILL.md) | Use only when asked to threat-model a repository or system: assets, trust boundaries, STRIDE, attack trees, prioritized mitigations. Not for line-level code review. |
-| [`use-obsidian-cli`](../library/skills/use-obsidian-cli/SKILL.md) | Obsidian CLI against a running Obsidian app: read, create, search and edit notes, tasks and properties; reload plugins, run JS, capture errors and inspect the DOM during plugin work. |
 
 ## product-and-launch
 
 Research a market, choose positioning, prepare brand/product copy, refine the interface and plan a launch.
 
-16 additions; 27 selected in total.
+6 additions; 17 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-writing-voice-guide`](../shared/build-writing-voice-guide/SKILL.md) | Extract or maintain a personal or product writing-voice guide from real source samples. |
-| [`create-sales-materials`](../library/skills/create-sales-materials/SKILL.md) | Sales collateral: pitch decks, one-pagers, objection handling, demo scripts, talk tracks, playbooks, ROI cases. Use for assets that help a sales team close. Not for public comparison pages (write-and-adapt-copy, vs-page-writer mode). |
 | [`diagnose-and-generate-names`](../library/skills/diagnose-and-generate-names/SKILL.md) | Naming diagnosis and generation for brands, products, characters, places and titles. Use when a name feels off or a set of names needs a systematic method. |
-| [`improve-conversion-rates`](../library/skills/improve-conversion-rates/SKILL.md) | Analyze a marketing page or plan a conversion experiment and its behavioral hypothesis. |
-| [`improve-seo`](../library/skills/improve-seo/SKILL.md) | SEO work: technical audits, indexing and crawlability, metadata, schema/JSON-LD, AI-search citations, programmatic SEO pages. Use for ranking or traffic problems or SEO implementation. |
-| [`manage-sales-pipeline`](../library/skills/manage-sales-pipeline/SKILL.md) | RevOps systems: lead lifecycle, scoring, routing, MQL/SQL handoff, pipeline stages, deal desk, CRM automation and hygiene. Use when marketing-to-sales flow breaks. Not for drip sequences (write-and-adapt-copy). |
 | [`manage-stripe-account`](../skills/manage-stripe-account/SKILL.md) | Use before any Stripe account action: invoices, refunds, subscriptions, customers or prices. Confirms account and test/live mode, prevents duplicate effects, reads back results. |
-| [`model-startup-finances`](../library/skills/model-startup-finances/SKILL.md) | Startup finance: financial models, burn and runway, fundraising scenarios, TAM/SAM/SOM sizing, SaaS metrics dashboards. Use when modeling a startup's numbers. Not for accounting close. |
-| [`plan-ad-campaigns`](../library/skills/plan-ad-campaigns/SKILL.md) | Paid ad campaigns on Google, Meta, LinkedIn, X and others: strategy, audiences, bidding, budgets, tracking, ROAS and CPA. Not for landing pages (improve-conversion-rates). |
-| [`plan-content-strategy`](../library/skills/plan-content-strategy/SKILL.md) | Content strategy: decide what to publish and plan topic clusters, pillars or an editorial calendar. Not for writing one piece or social posts (write-and-adapt-copy). |
 | [`prepare-product-launch`](../shared/prepare-product-launch/SKILL.md) | Prepare a product marketing packet or a requested product, feature or beta launch plan. |
-| [`present-data-findings`](../library/skills/present-data-findings/SKILL.md) | Data narrative: turn analysis results into a stakeholder report or presentation with context, chosen charts and a clear recommendation. |
-| [`research-market-positioning`](../library/skills/research-market-positioning/SKILL.md) | Research customers and competitors and develop evidence-backed product positioning. |
-| [`slide-decks`](../library/skills/slide-decks/SKILL.md) | Design, create, revise or inspect a presentation, including PowerPoint files and slide narrative. |
 | [`verify-claims`](../library/skills/verify-claims/SKILL.md) | Check claims in generated text or a public narrative against cited sources as a separate verification pass. |
 | [`write-and-adapt-copy`](../library/skills/write-and-adapt-copy/SKILL.md) | Write or adapt requested marketing pages, social posts, email sequences, internal updates, book blurbs or comparison copy. |
 
@@ -266,21 +228,13 @@ Research a market, choose positioning, prepare brand/product copy, refine the in
 
 Find and check sources, develop an argument, write or revise, and produce documents.
 
-14 additions; 25 selected in total.
+6 additions; 17 selected in total.
 
 | Skill | Purpose |
 |---|---|
-| [`analyze-technology-impact`](../library/skills/analyze-technology-impact/SKILL.md) | Technology impact: analyze a technology's societal effects with McLuhan's tetrad when evaluating adoption, policy or a new tool. Not for vendor or cost comparisons. |
 | [`build-writing-voice-guide`](../shared/build-writing-voice-guide/SKILL.md) | Extract or maintain a personal or product writing-voice guide from real source samples. |
-| [`diagnose-reasoning`](../library/skills/diagnose-reasoning/SKILL.md) | Thinking audit: diagnose a stuck or distorted reasoning process by checking cognitive orientation and the balance of thinking operations. |
-| [`docx-files`](../library/skills/docx-files/SKILL.md) | DOCX files: read, create or edit .docx documents with python-docx and render pages to check layout. Not for PDFs or Markdown docs. |
 | [`investigate-code`](../library/skills/investigate-code/SKILL.md) | Investigate a codebase, explain a flow or design decision, or inspect a lockfile-pinned dependency implementation. |
-| [`pdf-files`](../library/skills/pdf-files/SKILL.md) | PDF reading, creation or review where layout matters: render pages with Poppler to check visually; generate with reportlab; extract with pdfplumber or pypdf. |
-| [`plan-content-strategy`](../library/skills/plan-content-strategy/SKILL.md) | Content strategy: decide what to publish and plan topic clusters, pillars or an editorial calendar. Not for writing one piece or social posts (write-and-adapt-copy). |
-| [`present-data-findings`](../library/skills/present-data-findings/SKILL.md) | Data narrative: turn analysis results into a stakeholder report or presentation with context, chosen charts and a clear recommendation. |
 | [`research-with-sources`](../library/skills/research-with-sources/SKILL.md) | Research a question through quick web lookup, cited primary-source investigation, official OpenAI docs or a supplied ebook collection. |
-| [`slide-decks`](../library/skills/slide-decks/SKILL.md) | Design, create, revise or inspect a presentation, including PowerPoint files and slide narrative. |
-| [`spreadsheet-files`](../library/skills/spreadsheet-files/SKILL.md) | Create, edit, analyze or format .xlsx, .csv or .tsv with openpyxl and pandas while preserving formulas and formatting; render via LibreOffice for checks. Use for spreadsheet file work. |
 | [`verify-claims`](../library/skills/verify-claims/SKILL.md) | Check claims in generated text or a public narrative against cited sources as a separate verification pass. |
 | [`write-and-adapt-copy`](../library/skills/write-and-adapt-copy/SKILL.md) | Write or adapt requested marketing pages, social posts, email sequences, internal updates, book blurbs or comparison copy. |
 | [`write-and-revise-nonfiction`](../library/skills/write-and-revise-nonfiction/SKILL.md) | Develop or revise nonfiction, technical documentation, summaries or spoken adaptations from the supplied material. |

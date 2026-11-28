@@ -9,13 +9,11 @@ fix-bugs
 golang
 hillclimb
 improve-performance
-integrate-stripe-payments
 investigate-code
 manage-git-and-prs
 manage-infrastructure
 manage-roadmaps-and-issues
 map-codebase
-pci-dss-compliance
 plan-and-implement-changes
 postgres
 privacy-controls
@@ -25,9 +23,7 @@ refactor-code
 research-with-sources
 review-code-changes
 rust
-secure-web-code
 style-web-ui
-summarize-commits
 temporal-workflows
 test-driven-development
 threat-modeling

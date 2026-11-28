@@ -79,14 +79,6 @@
     ]
   },
   {
-    "name": "build-userscripts",
-    "description": "'Userscript implementation and debugging: page lifecycle, browser permissions, injection, and update behavior.'",
-    "scope": "optional",
-    "sources": [
-      "develop-userscripts"
-    ]
-  },
-  {
     "name": "diagnose-crash",
     "description": "Diagnose a local Linux process crash from systemd-coredump evidence and debugger inspection.",
     "scope": "personal",
@@ -143,14 +135,6 @@
     "sources": []
   },
   {
-    "name": "tradingview-lightweight-charts",
-    "description": "'TradingView Lightweight Charts implementation: series, time scales, live updates, plugins, and framework integration.'",
-    "scope": "optional",
-    "sources": [
-      "lightweight-charts"
-    ]
-  },
-  {
     "name": "evaluate-llm-behavior",
     "description": "Evaluate LLM behavior with representative datasets, baselines, task metrics, and reproducible results.",
     "scope": "personal",
@@ -191,14 +175,6 @@
     "scope": "personal",
     "sources": [
       "omarchy"
-    ]
-  },
-  {
-    "name": "build-opentui-apps",
-    "description": "Build OpenTUI terminal interfaces with the correct renderer lifecycle, input handling, and framework bindings.",
-    "scope": "optional",
-    "sources": [
-      "opentui"
     ]
   },
   {
@@ -299,22 +275,6 @@
     ]
   },
   {
-    "name": "secure-web-code",
-    "description": "Requested security review or secure coding guidance for Python, JavaScript/TypeScript, and Go.",
-    "scope": "personal",
-    "sources": [
-      "security-best-practices"
-    ]
-  },
-  {
-    "name": "analyze-code-ownership",
-    "description": "Requested security ownership and bus-factor analysis from Git history; identify sensitive-code ownership gaps.",
-    "scope": "personal",
-    "sources": [
-      "security-ownership-map"
-    ]
-  },
-  {
     "name": "threat-modeling",
     "description": "'Requested repository threat model: assets, trust boundaries, attacker paths, and prioritized mitigations.'",
     "scope": "personal",
@@ -398,14 +358,6 @@
     ]
   },
   {
-    "name": "build-vscode-extensions",
-    "description": "VS Code extension commands, menus, contribution visibility, and localized user-facing strings.",
-    "scope": "optional",
-    "sources": [
-      "vscode-extension-development"
-    ]
-  },
-  {
     "name": "manage-infrastructure",
     "scope": "optional",
     "description": "Operate homelab services or use the matching infrastructure, repository-administration or host-runtime runbook.",
@@ -475,15 +427,6 @@
     ]
   },
   {
-    "name": "summarize-commits",
-    "description": "Summarize authored commits for a requested date range as a short status update or weekly review.",
-    "scope": "optional",
-    "sources": [
-      "commit-recap",
-      "weekly-commit-recap"
-    ]
-  },
-  {
     "name": "control-browser-and-desktop",
     "description": "Operate a permitted browser or isolated desktop, or capture a requested host screenshot using the current client tools.",
     "scope": "personal",
@@ -523,15 +466,6 @@
     ]
   },
   {
-    "name": "configure-opencode",
-    "description": "Configure OpenCode agents, skills, plugins, MCP, permissions or its supported scheduler.",
-    "scope": "optional",
-    "sources": [
-      "opencode-config-tuner",
-      "opencode-cron"
-    ]
-  },
-  {
     "name": "manage-skills-and-plugins",
     "description": "Create or evaluate agent skills, install an explicitly requested unmanaged skill, or scaffold a Codex or Cursor plugin.",
     "scope": "optional",
@@ -540,16 +474,6 @@
       "codex-skill-fetch",
       "codex-plugin-scaffold",
       "cursor-plugin-forge"
-    ]
-  },
-  {
-    "name": "ralph-workflow",
-    "description": "Explain, start or stop a Ralph iteration loop when explicitly requested and supported by the current client.",
-    "scope": "optional",
-    "sources": [
-      "ralph-loop-explainer",
-      "ralph-loop-start",
-      "ralph-loop-stop"
     ]
   },
   {
@@ -620,35 +544,6 @@
       "status-memo-writer",
       "book-blurb-doctor",
       "vs-page-writer"
-    ]
-  },
-  {
-    "name": "research-market-positioning",
-    "description": "Research customers and competitors and develop evidence-backed product positioning.",
-    "scope": "optional",
-    "sources": [
-      "market-position-map",
-      "customer-voice-miner",
-      "rival-dossier"
-    ]
-  },
-  {
-    "name": "improve-conversion-rates",
-    "description": "Analyze a marketing page or plan a conversion experiment and its behavioral hypothesis.",
-    "scope": "optional",
-    "sources": [
-      "landing-page-cro",
-      "persuasion-levers",
-      "split-test-planner"
-    ]
-  },
-  {
-    "name": "slide-decks",
-    "description": "Design, create, revise or inspect a presentation, including PowerPoint files and slide narrative.",
-    "scope": "optional",
-    "sources": [
-      "pptx-forge",
-      "slide-story-design"
     ]
   },
   {

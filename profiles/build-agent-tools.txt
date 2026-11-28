@@ -2,9 +2,6 @@
 build-cli-tools
 build-mcp-servers
 build-rag-pipelines
-build-with-cursor-sdk
-claude-code-git-safety
-configure-opencode
 coordinate-parallel-agents
 evaluate-llm-behavior
 fix-mcp-connections
@@ -14,7 +11,6 @@ improve-workflow-from-sessions
 manage-git-and-prs
 manage-infrastructure
 manage-skills-and-plugins
-ralph-workflow
 research-with-sources
 review-code-changes
 typescript

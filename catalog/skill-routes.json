@@ -19,27 +19,6 @@
         "when": "When extraction leaves a character arc, relationship or lie-want-need gap."
       }
     ],
-    "analyze-ram-dumps": [
-      {
-        "skill": "reverse-engineer-binaries-protocols",
-        "kind": "optional",
-        "when": "When an extracted process or injected region needs disassembly."
-      }
-    ],
-    "analyze-technology-impact": [
-      {
-        "skill": "research-with-sources",
-        "kind": "optional",
-        "when": "When tetrad claims need cited historical or empirical evidence."
-      }
-    ],
-    "backtest-trading-strategies": [
-      {
-        "skill": "tradingview-lightweight-charts",
-        "kind": "optional",
-        "when": "When the user asks for an interactive price or equity chart of the results."
-      }
-    ],
     "build-and-fix-auth": [
       {
         "skill": "verify-implementation",
@@ -125,11 +104,6 @@
         "when": "When the tool ships installer, wrapper or completion scripts."
       },
       {
-        "skill": "build-opentui-apps",
-        "kind": "optional",
-        "when": "When the tool needs a full-screen OpenTUI interface."
-      },
-      {
         "skill": "golang",
         "kind": "optional",
         "when": "When implementing the CLI in Go."
@@ -189,27 +163,6 @@
         "when": "When the vector or keyword index lives in PostgreSQL."
       }
     ],
-    "build-web-games": [
-      {
-        "skill": "improve-game-design",
-        "kind": "optional",
-        "when": "When the game runs correctly but playtesting shows it is not fun."
-      }
-    ],
-    "build-with-cursor-sdk": [
-      {
-        "skill": "manage-deployment-secrets",
-        "kind": "optional",
-        "when": "When CURSOR_API_KEY must be injected into CI or a running service."
-      }
-    ],
-    "check-and-tune-systems": [
-      {
-        "skill": "fix-bugs",
-        "kind": "optional",
-        "when": "When a bottleneck needs root-cause work beyond a configuration change."
-      }
-    ],
     "clean-up-test-suites": [
       {
         "skill": "build-and-fix-ci",
@@ -222,13 +175,6 @@
         "when": "When a coverage gap left after pruning is to be rebuilt test-first."
       }
     ],
-    "configure-opencode": [
-      {
-        "skill": "fix-mcp-connections",
-        "kind": "optional",
-        "when": "When an MCP server configured for OpenCode fails to connect, authenticate or list tools."
-      }
-    ],
     "coordinate-parallel-agents": [
       {
         "skill": "manage-git-and-prs",
@@ -239,33 +185,6 @@
         "skill": "review-code-changes",
         "kind": "optional",
         "when": "When the combined output of parallel workers needs review before integration."
-      }
-    ],
-    "create-sales-materials": [
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When the request also covers public comparison pages or cold outreach."
-      },
-      {
-        "skill": "slide-decks",
-        "kind": "optional",
-        "when": "When a pitch deck must be delivered as a presentation file."
-      },
-      {
-        "skill": "research-market-positioning",
-        "kind": "optional",
-        "when": "When the collateral needs buyer, competitor or positioning evidence the user has not supplied."
-      },
-      {
-        "skill": "model-startup-finances",
-        "kind": "optional",
-        "when": "When an ROI case or pitch depends on an undecided price or packaging."
-      },
-      {
-        "skill": "manage-sales-pipeline",
-        "kind": "optional",
-        "when": "When a playbook depends on stage definitions or handoff rules that are not settled."
       }
     ],
     "create-subcult-branding": [
@@ -283,18 +202,6 @@
         "skill": "generate-and-edit-images",
         "kind": "optional",
         "when": "When a requested asset needs generated raster art."
-      }
-    ],
-    "create-videos": [
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When a video needs its script or on-screen copy written."
-      },
-      {
-        "skill": "generate-and-edit-images",
-        "kind": "optional",
-        "when": "When a video needs generated stills or reference frames."
       }
     ],
     "define-requirements": [
@@ -416,18 +323,6 @@
         "when": "When character transformation or subtext breaks across paths."
       }
     ],
-    "diagnose-reasoning": [
-      {
-        "skill": "verify-claims",
-        "kind": "optional",
-        "when": "When the reasoning failure turns on whether specific factual claims hold."
-      },
-      {
-        "skill": "research-with-sources",
-        "kind": "optional",
-        "when": "When the diagnosis exposes evidence gaps that need sourcing."
-      }
-    ],
     "diagnose-song-lyrics": [
       {
         "skill": "edit-fiction",
@@ -469,11 +364,6 @@
         "skill": "design-fictional-languages",
         "kind": "optional",
         "when": "When the requested canon work includes constructed-language design."
-      },
-      {
-        "skill": "analyze-technology-impact",
-        "kind": "optional",
-        "when": "When an invented technology's societal effects must be worked out."
       },
       {
         "skill": "edit-fiction",
@@ -532,11 +422,6 @@
     ],
     "generate-and-edit-images": [
       {
-        "skill": "create-videos",
-        "kind": "optional",
-        "when": "When the requested marketing asset is video rather than a still."
-      },
-      {
         "skill": "create-subcult-branding",
         "kind": "optional",
         "when": "When SUBCULT marketing art must follow the Studio brand system."
@@ -581,25 +466,6 @@
         "when": "When recalled work shows a habit worth turning into a durable skill."
       }
     ],
-    "improve-conversion-rates": [
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When the page needs a full copy rewrite or test-variant copy."
-      },
-      {
-        "skill": "improve-seo",
-        "kind": "optional",
-        "when": "When an experiment needs analytics tracking set up first."
-      }
-    ],
-    "improve-game-design": [
-      {
-        "skill": "build-web-games",
-        "kind": "optional",
-        "when": "When a design change must be built into an HTML/JS canvas game."
-      }
-    ],
     "improve-performance": [
       {
         "skill": "build-and-fix-observability",
@@ -625,18 +491,6 @@
         "skill": "golang",
         "kind": "optional",
         "when": "When profiling Go code with pprof or benchmarks."
-      }
-    ],
-    "improve-seo": [
-      {
-        "skill": "plan-content-strategy",
-        "kind": "optional",
-        "when": "When the fix is a topic-cluster or editorial plan."
-      },
-      {
-        "skill": "improve-performance",
-        "kind": "optional",
-        "when": "When Core Web Vitals or page speed is the ranking problem."
       }
     ],
     "hillclimb": [
@@ -676,23 +530,6 @@
         "skill": "write-plainly",
         "kind": "required",
         "when": "When writing the text of a skill drafted by the mode-skill-miner mode."
-      }
-    ],
-    "integrate-stripe-payments": [
-      {
-        "skill": "manage-stripe-account",
-        "kind": "optional",
-        "when": "When the integration needs Stripe products, prices or webhook endpoints created or changed."
-      },
-      {
-        "skill": "pci-dss-compliance",
-        "kind": "optional",
-        "when": "When the flow handles card data outside Stripe-hosted fields."
-      },
-      {
-        "skill": "verify-implementation",
-        "kind": "optional",
-        "when": "Before claiming a payment or webhook flow works."
       }
     ],
     "investigate-code": [
@@ -785,35 +622,11 @@
         "when": "When triage or a spike needs cited code evidence."
       }
     ],
-    "manage-sales-pipeline": [
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When lifecycle or nurture emails need writing."
-      },
-      {
-        "skill": "create-sales-materials",
-        "kind": "optional",
-        "when": "When pipeline work needs sales collateral or objection handling."
-      },
-      {
-        "skill": "prepare-product-launch",
-        "kind": "optional",
-        "when": "When the pipeline change is part of a go-to-market launch."
-      }
-    ],
     "manage-skills-and-plugins": [
       {
         "skill": "build-mcp-servers",
         "kind": "optional",
         "when": "When a scaffolded plugin must bundle a new MCP server."
-      }
-    ],
-    "manage-stripe-account": [
-      {
-        "skill": "integrate-stripe-payments",
-        "kind": "optional",
-        "when": "When the requested change is application payment code rather than an account action."
       }
     ],
     "manage-super-productivity": [
@@ -833,52 +646,6 @@
         "skill": "investigate-code",
         "kind": "optional",
         "when": "When orientation turns into explaining one flow, design decision or dependency internals."
-      }
-    ],
-    "model-startup-finances": [
-      {
-        "skill": "research-with-sources",
-        "kind": "optional",
-        "when": "When market sizing or benchmarks need sourced public figures."
-      },
-      {
-        "skill": "spreadsheet-files",
-        "kind": "optional",
-        "when": "When the model must be delivered as an .xlsx workbook."
-      },
-      {
-        "skill": "present-data-findings",
-        "kind": "optional",
-        "when": "When the model's results must become an investor or board narrative."
-      }
-    ],
-    "pci-dss-compliance": [
-      {
-        "skill": "integrate-stripe-payments",
-        "kind": "optional",
-        "when": "When scope reduction relies on Stripe-hosted Checkout or tokenization."
-      },
-      {
-        "skill": "secure-web-code",
-        "kind": "optional",
-        "when": "When the user also asks for a security review of the payment code."
-      }
-    ],
-    "plan-ad-campaigns": [
-      {
-        "skill": "improve-conversion-rates",
-        "kind": "optional",
-        "when": "When post-click page conversion is what limits ROAS or CPA."
-      },
-      {
-        "skill": "generate-and-edit-images",
-        "kind": "optional",
-        "when": "When the campaign needs rendered image ad creative."
-      },
-      {
-        "skill": "research-market-positioning",
-        "kind": "optional",
-        "when": "When audience or competitor research for targeting is missing."
       }
     ],
     "plan-and-implement-changes": [
@@ -965,28 +732,6 @@
         "when": "When lesson content needs current or primary sources."
       }
     ],
-    "plan-content-strategy": [
-      {
-        "skill": "build-writing-voice-guide",
-        "kind": "optional",
-        "when": "When an approved written voice must guide the editorial plan."
-      },
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When existing assets need adaptation into the planned channels."
-      },
-      {
-        "skill": "improve-seo",
-        "kind": "optional",
-        "when": "When the requested roadmap depends on a search-content audit."
-      },
-      {
-        "skill": "research-market-positioning",
-        "kind": "optional",
-        "when": "When topic choices depend on customer language or competitor content gaps."
-      }
-    ],
     "postgres": [
       {
         "skill": "verify-implementation",
@@ -1004,33 +749,6 @@
         "skill": "write-and-adapt-copy",
         "kind": "optional",
         "when": "When the launch plan needs announcement, email or landing copy."
-      },
-      {
-        "skill": "improve-conversion-rates",
-        "kind": "optional",
-        "when": "When a launch or waitlist page needs conversion work."
-      },
-      {
-        "skill": "create-sales-materials",
-        "kind": "optional",
-        "when": "When the launch needs sales collateral or enablement."
-      },
-      {
-        "skill": "research-market-positioning",
-        "kind": "optional",
-        "when": "When the packet lacks evidence-backed positioning."
-      },
-      {
-        "skill": "plan-ad-campaigns",
-        "kind": "optional",
-        "when": "When the launch plan includes paid campaigns."
-      }
-    ],
-    "present-data-findings": [
-      {
-        "skill": "slide-decks",
-        "kind": "optional",
-        "when": "When the findings must be delivered as a presentation file."
       }
     ],
     "privacy-controls": [
@@ -1113,43 +831,6 @@
         "when": "When the refactor needs a new module boundary rather than local cleanup."
       }
     ],
-    "research-market-positioning": [
-      {
-        "skill": "verify-claims",
-        "kind": "required",
-        "when": "Before delivering sourced competitor claims."
-      },
-      {
-        "skill": "research-with-sources",
-        "kind": "optional",
-        "when": "When finding or refreshing public competitor sources."
-      },
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When the user also requests comparison-page copy from the researched profiles."
-      },
-      {
-        "skill": "create-sales-materials",
-        "kind": "optional",
-        "when": "When the user also requests sales battle cards."
-      },
-      {
-        "skill": "plan-content-strategy",
-        "kind": "optional",
-        "when": "When the research should decide what content to publish."
-      },
-      {
-        "skill": "improve-conversion-rates",
-        "kind": "optional",
-        "when": "When customer research should be applied to a specific page."
-      },
-      {
-        "skill": "plan-ad-campaigns",
-        "kind": "optional",
-        "when": "When research findings feed paid ad targeting or messaging."
-      }
-    ],
     "research-with-sources": [
       {
         "skill": "verify-claims",
@@ -1157,23 +838,11 @@
         "when": "For the final source-to-claim check on the research note."
       }
     ],
-    "reverse-engineer-binaries-protocols": [
-      {
-        "skill": "analyze-ram-dumps",
-        "kind": "optional",
-        "when": "When unpacked code or keys exist only in a RAM capture."
-      }
-    ],
     "review-code-changes": [
       {
         "skill": "write-and-revise-nonfiction",
         "kind": "optional",
         "when": "When changed documentation may disagree with implementation."
-      },
-      {
-        "skill": "secure-web-code",
-        "kind": "optional",
-        "when": "When the user asks for a security review of code beyond the diff."
       },
       {
         "skill": "react-and-nextjs",
@@ -1215,35 +884,6 @@
         "when": "When a measured Rust slowdown needs profiling before code changes."
       }
     ],
-    "secure-web-code": [
-      {
-        "skill": "threat-modeling",
-        "kind": "optional",
-        "when": "When the user also wants findings prioritized against a system threat model."
-      },
-      {
-        "skill": "build-and-fix-auth",
-        "kind": "optional",
-        "when": "When a confirmed finding in login, session or access-check code must be fixed."
-      },
-      {
-        "skill": "manage-deployment-secrets",
-        "kind": "optional",
-        "when": "When the review finds hardcoded or leaked credentials that must be moved or rotated."
-      }
-    ],
-    "slide-decks": [
-      {
-        "skill": "present-data-findings",
-        "kind": "optional",
-        "when": "When slide structure needs to communicate supplied quantitative evidence."
-      },
-      {
-        "skill": "write-and-revise-nonfiction",
-        "kind": "optional",
-        "when": "When adapting the slide story into a spoken script."
-      }
-    ],
     "style-web-ui": [
       {
         "skill": "verify-implementation",
@@ -1269,13 +909,6 @@
         "skill": "throwaway-prototype",
         "kind": "optional",
         "when": "When the visual direction must be chosen by comparing switchable UI variants."
-      }
-    ],
-    "summarize-commits": [
-      {
-        "skill": "write-and-adapt-copy",
-        "kind": "optional",
-        "when": "When the recap must become a formatted internal status report."
       }
     ],
     "temporal-workflows": [
@@ -1309,19 +942,9 @@
     ],
     "threat-modeling": [
       {
-        "skill": "secure-web-code",
-        "kind": "optional",
-        "when": "When a modeled threat needs line-level confirmation in Python, JavaScript/TypeScript or Go web code."
-      },
-      {
         "skill": "map-codebase",
         "kind": "optional",
         "when": "When repository structure is unknown."
-      },
-      {
-        "skill": "analyze-code-ownership",
-        "kind": "optional",
-        "when": "When the user also asks who owns the sensitive code the model identifies."
       }
     ],
     "throwaway-prototype": [
@@ -1404,34 +1027,14 @@
         "when": "When a draft reads as generic AI phrasing and needs the evidence-informed review."
       },
       {
-        "skill": "improve-conversion-rates",
-        "kind": "optional",
-        "when": "When page structure or strategy needs work, not just copy."
-      },
-      {
         "skill": "diagnose-and-generate-names",
         "kind": "optional",
         "when": "When a tagline needs sound-level work or a new name."
       },
       {
-        "skill": "improve-seo",
-        "kind": "optional",
-        "when": "When comparison pages need schema, metadata or programmatic SEO work."
-      },
-      {
-        "skill": "manage-sales-pipeline",
-        "kind": "optional",
-        "when": "When the lifecycle stages that trigger an email sequence must be defined."
-      },
-      {
         "skill": "prepare-product-launch",
         "kind": "optional",
         "when": "When social posts must be coordinated with a launch plan."
-      },
-      {
-        "skill": "create-sales-materials",
-        "kind": "optional",
-        "when": "When comparison research must also become internal sales collateral."
       },
       {
         "skill": "develop-and-draft-fiction",
@@ -1454,11 +1057,6 @@
         "skill": "verify-claims",
         "kind": "optional",
         "when": "When a draft's factual claims must be checked against cited sources before delivery."
-      },
-      {
-        "skill": "slide-decks",
-        "kind": "optional",
-        "when": "When spoken content is adapted alongside slides."
       },
       {
         "skill": "investigate-code",

@@ -157,7 +157,6 @@ Parse the original question/content for intent:
 - To voice assistant responses
 
 **Complementary:**
-- `slide-decks`: For visual + spoken coordination
 - `edit-fiction`: For conversational delivery patterns
 
 ## Anti-Patterns
