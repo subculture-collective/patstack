@@ -66,7 +66,7 @@ class ConsolidationTests(unittest.TestCase):
             self.assertEqual(selected, set(names))
             self.assertEqual(len(selected), 105)
             core = selection(ROOT, [])[0]
-            self.assertEqual(len(core), 18)
+            self.assertEqual(len(core), 19)
             self.assertIn('write-plainly', core)
             self.assertIn('create-subcult-branding', core)
             self.assertIn('style-web-ui', core)

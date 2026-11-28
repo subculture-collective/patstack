@@ -3,6 +3,7 @@ bash-scripts
 build-and-fix-ci
 create-subcult-branding
 define-requirements
+design-architecture
 find-and-load-skills
 fix-bugs
 handoff-and-recall-work

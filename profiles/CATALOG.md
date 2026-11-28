@@ -22,7 +22,7 @@ See [the guide](../docs/SKILL-GROUPS.md) for selection, ownership and recovery.
 
 Everyday repository work, debugging, delivery, documentation and basic operations.
 
-18 core members; 18 selected in total.
+19 core members; 19 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -30,6 +30,7 @@ Everyday repository work, debugging, delivery, documentation and basic operation
 | [`build-and-fix-ci`](../skills/build-and-fix-ci/SKILL.md) | Use when a CI run or PR check fails, when watching checks until green on GitHub or Gitea Actions, or when designing pipelines, SAST scanning or pre-commit hooks. Not for test-suite design, or root-causing a test that also fails locally (fix-bugs). |
 | [`create-subcult-branding`](../skills/create-subcult-branding/SKILL.md) | Studio brand system. Use to compare visual directions, write brand guides and tokens, produce asset packs, or take a SUBCULT product through branding, marketing and a small product site, working from subcult-tv/studio. Not for routine UI fixes. |
 | [`define-requirements`](../shared/define-requirements/SKILL.md) | Resolve requirements and produce a requested PRD, recurring-workflow specification or decision questionnaire. |
+| [`design-architecture`](../skills/design-architecture/SKILL.md) | Design or critique architecture and module boundaries, compare interface alternatives, or plan deeper modules. |
 | [`find-and-load-skills`](../shared/find-and-load-skills/SKILL.md) | Use when a task needs skills beyond the active list, or a procedure has required or optional companion skills. Route through default owners and load qualified specialists on demand; keep the current Subsets selection unless a different working stack is requested. |
 | [`fix-bugs`](../skills/fix-bugs/SKILL.md) | Use when a bug or reproducible failing test needs a root cause: reproduce, isolate one variable at a time, verify the fix; also recurring-failure postmortems. A red CI check starts in build-and-fix-ci; slowness goes to improve-performance. |
 | [`handoff-and-recall-work`](../shared/handoff-and-recall-work/SKILL.md) | Recall recent work or record a handoff before a context reset, session continuation or explicitly requested background handoff. |
@@ -49,7 +50,7 @@ Everyday repository work, debugging, delivery, documentation and basic operation
 
 Build and configure agents, MCP servers, CLIs, retrieval, evaluations and development environments.
 
-15 additions; 33 selected in total.
+15 additions; 34 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -73,14 +74,13 @@ Build and configure agents, MCP servers, CLIs, retrieval, evaluations and develo
 
 Take a feature from understanding and design through implementation, review, tests and a PR.
 
-25 additions; 43 selected in total.
+24 additions; 43 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`build-and-fix-auth`](../skills/build-and-fix-auth/SKILL.md) | Use when implementing or debugging login, sessions, JWT or refresh tokens, OAuth2/OIDC, RBAC, or object-level access checks. Not for secret storage (manage-deployment-secrets) or broad security audits. |
 | [`build-apis`](../skills/build-apis/SKILL.md) | Use when designing or changing REST or GraphQL contracts, OpenAPI specs, Node.js (Express/Fastify) services, or WebSocket/Socket.IO APIs. Not for login or access control; use build-and-fix-auth. |
 | [`clean-up-test-suites`](../skills/clean-up-test-suites/SKILL.md) | Use when a test suite is oversized, slow, flaky or brittle: baseline it, delete obsolete tests with evidence, reshape around contracts. Not for test-first work (test-driven-development). |
-| [`design-architecture`](../skills/design-architecture/SKILL.md) | Design or critique architecture and module boundaries, compare interface alternatives, or plan deeper modules. |
 | [`golang`](../skills/golang/SKILL.md) | Use when writing, testing or profiling Go code: goroutines and channels, interfaces, generics, error handling, project layout, gRPC. Not for MCP server design; use build-mcp-servers. |
 | [`improve-performance`](../skills/improve-performance/SKILL.md) | Use when latency, CPU, memory, throughput or build time regressed or must improve: reproduce, profile, change one factor, re-measure. Not for functional bugs (fix-bugs). |
 | [`integrate-stripe-payments`](../library/skills/integrate-stripe-payments/SKILL.md) | Stripe integration code: Checkout, Payment Intents, subscriptions, customer portal and signed webhooks. Use when adding or fixing Stripe payment flows in an app. Not for account operations; use manage-stripe-account. |
@@ -107,7 +107,7 @@ Take a feature from understanding and design through implementation, review, tes
 
 Plan and produce visual, audio, video or slide material with a coherent voice and delivery format.
 
-7 additions; 25 selected in total.
+7 additions; 26 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -123,7 +123,7 @@ Plan and produce visual, audio, video or slide material with a coherent voice an
 
 Investigate evidence, analyze data, compare alternatives and communicate a decision.
 
-11 additions; 29 selected in total.
+11 additions; 30 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -143,14 +143,13 @@ Investigate evidence, analyze data, compare alternatives and communicate a decis
 
 Reproduce a failure, inspect code/runtime evidence, repair it and prove the result.
 
-9 additions; 27 selected in total.
+8 additions; 27 selected in total.
 
 | Skill | Purpose |
 |---|---|
 | [`analyze-ram-dumps`](../library/skills/analyze-ram-dumps/SKILL.md) | Memory forensics on RAM captures: acquisition, Volatility 3 process and network analysis, artifact extraction and malware triage. Use during incident response or dump analysis. |
 | [`build-and-fix-observability`](../skills/build-and-fix-observability/SKILL.md) | Use when adding or fixing metrics, traces, dashboards, alerts or SLOs: Prometheus, Grafana, OpenTelemetry, Jaeger/Tempo, error budgets. Not for profiling slow code (improve-performance). |
 | [`clean-up-test-suites`](../skills/clean-up-test-suites/SKILL.md) | Use when a test suite is oversized, slow, flaky or brittle: baseline it, delete obsolete tests with evidence, reshape around contracts. Not for test-first work (test-driven-development). |
-| [`design-architecture`](../skills/design-architecture/SKILL.md) | Design or critique architecture and module boundaries, compare interface alternatives, or plan deeper modules. |
 | [`fix-mcp-connections`](../skills/fix-mcp-connections/SKILL.md) | Use when an MCP server fails to register, connect, initialize, list tools, authenticate or reload in Codex, Claude Code or OpenCode. Not for building a new server (build-mcp-servers). |
 | [`improve-performance`](../skills/improve-performance/SKILL.md) | Use when latency, CPU, memory, throughput or build time regressed or must improve: reproduce, profile, change one factor, re-measure. Not for functional bugs (fix-bugs). |
 | [`manage-infrastructure`](../library/skills/manage-infrastructure/SKILL.md) | Operate homelab services or use the matching infrastructure, repository-administration or host-runtime runbook. |
@@ -161,7 +160,7 @@ Reproduce a failure, inspect code/runtime evidence, repair it and prove the resu
 
 Develop stories and settings, draft scenes, revise character/dialogue, and maintain continuity.
 
-9 additions; 27 selected in total.
+9 additions; 28 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -179,7 +178,7 @@ Develop stories and settings, draft scenes, revise character/dialogue, and maint
 
 Plan learning, study examples, tutor, build exercises and review progress.
 
-3 additions; 21 selected in total.
+3 additions; 22 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -191,7 +190,7 @@ Plan learning, study examples, tutor, build exercises and review progress.
 
 Build and test mobile, terminal, editor, browser and interactive interfaces.
 
-11 additions; 29 selected in total.
+11 additions; 30 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -211,7 +210,7 @@ Build and test mobile, terminal, editor, browser and interactive interfaces.
 
 Operate services and personal tools, investigate incidents, change infrastructure and verify recovery.
 
-9 additions; 27 selected in total.
+9 additions; 28 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -229,7 +228,7 @@ Operate services and personal tools, investigate incidents, change infrastructur
 
 Research a market, choose positioning, prepare brand/product copy, refine the interface and plan a launch.
 
-16 additions; 34 selected in total.
+16 additions; 35 selected in total.
 
 | Skill | Purpose |
 |---|---|
@@ -254,7 +253,7 @@ Research a market, choose positioning, prepare brand/product copy, refine the in
 
 Find and check sources, develop an argument, write or revise, and produce documents.
 
-11 additions; 29 selected in total.
+11 additions; 30 selected in total.
 
 | Skill | Purpose |
 |---|---|

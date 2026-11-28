@@ -177,3 +177,8 @@ Phase 2 runs. Adopt it only if it beats the current setup on those tasks.
    tests, and redeploy. For one task only, `subsets apply --build-and-ship` or
    `find-and-load-skills` reaches it without a change.
 4. Phases 3 and 4 are not started.
+5. Phase 1 done by the owner on 2026-11-27, except that the owner wanted
+   `improve-codebase-architecture` kept. Patstack already carries it as the
+   module-deepener mode of `design-architecture` (merged on 2026-11-03), so
+   `design-architecture` joins core instead of re-enabling the plugin. Core
+   is now 19.
