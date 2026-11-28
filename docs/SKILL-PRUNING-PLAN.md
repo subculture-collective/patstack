@@ -182,3 +182,15 @@ Phase 2 runs. Adopt it only if it beats the current setup on those tasks.
    module-deepener mode of `design-architecture` (merged on 2026-11-03), so
    `design-architecture` joins core instead of re-enabling the plugin. Core
    is now 19.
+6. On 2026-11-27 the owner approved a further cut to 11 core skills: the
+   ones carrying fleet rules (`manage-git-and-prs`,
+   `manage-roadmaps-and-issues`, `build-and-fix-ci`,
+   `manage-deployment-secrets`), `write-plainly`, `define-requirements`,
+   `design-architecture`, `handoff-and-recall-work`, `find-and-load-skills`,
+   and, at the owner's request, `style-web-ui` and `create-subcult-branding`.
+   `bash-scripts`, `fix-bugs`, `investigate-code`, `research-with-sources`,
+   `review-code-changes`, `verify-implementation`,
+   `write-and-revise-nonfiction` and `hillclimb` leave core; the ones not
+   already in `build-and-ship` join it. The global instructions now carry a
+   generated index of every skill outside core by task set (Phase 4, adopted
+   without the comparison run).

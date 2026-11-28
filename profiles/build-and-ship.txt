@@ -1,10 +1,13 @@
 # Take a feature from understanding and design through implementation, review, tests and a PR.
+bash-scripts
 build-and-fix-auth
 build-apis
 clean-up-test-suites
 define-requirements
 design-architecture
+fix-bugs
 golang
+hillclimb
 improve-performance
 integrate-stripe-payments
 investigate-code
@@ -20,6 +23,7 @@ python-projects
 react-and-nextjs
 refactor-code
 research-with-sources
+review-code-changes
 rust
 secure-web-code
 style-web-ui
@@ -30,4 +34,5 @@ threat-modeling
 throwaway-prototype
 typescript
 upgrade-major-versions
+verify-implementation
 write-and-revise-nonfiction

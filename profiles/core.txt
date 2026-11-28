@@ -1,20 +1,12 @@
-# Everyday repository work, debugging, delivery, documentation and basic operations.
-bash-scripts
+# Fleet rules for Git, PRs, issues, CI and secrets, plus requirements, architecture, UI style, branding and plain writing.
 build-and-fix-ci
 create-subcult-branding
 define-requirements
 design-architecture
 find-and-load-skills
-fix-bugs
 handoff-and-recall-work
-hillclimb
-investigate-code
 manage-deployment-secrets
 manage-git-and-prs
 manage-roadmaps-and-issues
-research-with-sources
-review-code-changes
 style-web-ui
-verify-implementation
-write-and-revise-nonfiction
 write-plainly

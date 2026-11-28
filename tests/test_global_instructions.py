@@ -32,6 +32,17 @@ class RenderTests(unittest.TestCase):
             for client in ('codex', 'claude'):
                 self.assertNotIn('blacktower', gi.render(host, client, 'x' * 40).lower())
 
+    def test_skill_index_lists_only_skills_outside_core(self):
+        text = gi.render('kvant', 'claude', 'x' * 40)
+        index = text[text.index('## Skills outside the active list'):text.index('## How I want you to work')]
+        self.assertIn('hillclimb', index)
+        self.assertIn('`build-and-ship`', index)
+        listed = {name.strip() for line in index.splitlines() if line.startswith('- `')
+                  for name in line.split(': ', 1)[1].split(',')}
+        core = {line for line in (ROOT / 'profiles/core.txt').read_text().splitlines()
+                if line and not line.startswith('#')}
+        self.assertFalse(listed & core)
+
     def test_context_and_rtk_files_follow_host_facts(self):
         soyuz = gi.render_all('soyuz', 'x' * 40)
         # Claude walks up from the working directory, so a ~/AGENTS.md would import HOMELAB twice.

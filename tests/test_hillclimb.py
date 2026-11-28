@@ -19,9 +19,9 @@ class HillclimbTests(unittest.TestCase):
                         actual = hashlib.sha256((ROOT / record[field]).read_bytes()).hexdigest()
                         self.assertEqual(actual, record['sha256'])
 
-    def test_skill_is_in_core(self):
-        core = (ROOT / 'profiles/core.txt').read_text().split()
-        self.assertIn('hillclimb', core)
+    def test_skill_is_in_build_and_ship(self):
+        stack = (ROOT / 'profiles/build-and-ship.txt').read_text().split()
+        self.assertIn('hillclimb', stack)
 
     def test_procedure_keeps_the_rules_the_video_found(self):
         body = (SKILL / 'SKILL.md').read_text()

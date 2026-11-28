@@ -76,9 +76,30 @@ def render(host, client, revision, source=ROOT / 'instructions'):
     if client == 'codex':
         host_lines.append('Keep harness or memory markup such as `<oai-mem-citation>` out of replies.')
     lines += ['## This host', ''] + ['- ' + line for line in host_lines] + ['']
+    lines += skill_index(source)
     working = (source / 'WORKING.md').read_text().strip().splitlines()
     lines += ['#' + line if line.startswith('#') else line for line in working]
     return '\n'.join(lines).rstrip() + '\n'
+
+
+def skill_index(source):
+    """List the skills outside core by task set, so agents know they exist."""
+    profiles = source.parent / 'profiles'
+    if not (profiles / 'core.txt').exists():
+        return []
+    def members(path):
+        return [line.strip() for line in path.read_text().splitlines() if line.strip() and not line.startswith('#')]
+    core = set(members(profiles / 'core.txt'))
+    lines = ['## Skills outside the active list', '',
+             'The active list is the core set. These task sets hold the other skills. When a task matches one, '
+             'or the user names one, load `find-and-load-skills` and resolve it by name.', '']
+    for path in sorted(profiles.glob('*.txt')):
+        if path.stem == 'core':
+            continue
+        extra = sorted(set(members(path)) - core)
+        if extra:
+            lines.append('- `' + path.stem + '`: ' + ', '.join(extra))
+    return lines + ['']
 
 
 def render_context(host, revision, source=ROOT / 'instructions'):

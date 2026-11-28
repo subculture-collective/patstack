@@ -8,7 +8,7 @@
   ],
   "core": "core",
   "stackDescriptions": {
-    "core": "Everyday repository work, debugging, delivery, documentation and basic operations.",
+    "core": "Fleet rules for Git, PRs, issues, CI and secrets, plus requirements, architecture, UI style, branding and plain writing.",
     "build-and-ship": "Take a feature from understanding and design through implementation, review, tests and a PR.",
     "diagnose-and-repair": "Reproduce a failure, inspect code/runtime evidence, repair it and prove the result.",
     "operate-homelab": "Operate services and personal tools, investigate incidents, change infrastructure and verify recovery.",
