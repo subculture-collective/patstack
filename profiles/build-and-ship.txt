@@ -1,7 +1,11 @@
 # Take a feature from understanding and design through implementation, review, tests and a PR.
+build-and-fix-auth
+build-apis
 clean-up-test-suites
 define-requirements
 design-architecture
+golang
+improve-performance
 integrate-stripe-payments
 investigate-code
 manage-git-and-prs
@@ -10,7 +14,10 @@ manage-roadmaps-and-issues
 map-codebase
 pci-dss-compliance
 plan-and-implement-changes
+postgres
 privacy-controls
+python-projects
+react-and-nextjs
 refactor-code
 research-with-sources
 rust
@@ -21,5 +28,6 @@ temporal-workflows
 test-driven-development
 threat-modeling
 throwaway-prototype
+typescript
 upgrade-major-versions
 write-and-revise-nonfiction

@@ -1,7 +1,7 @@
 # Skill pruning plan, November 27, 2026
 
-Status: **draft, not applied.** Nothing in this plan has changed a profile,
-bundle or client setting. The decisions in the last section belong to the owner.
+Status: **Phase 2 applied in source; Phase 1 waits on the owner's claude.ai
+account settings.** The owner's decisions are recorded at the end.
 
 ## Why
 
@@ -157,13 +157,23 @@ may work better than relying on `find-and-load-skills`. Add a compressed index
 of the task stacks to the generated global file as a third condition in the
 Phase 2 runs. Adopt it only if it beats the current setup on those tasks.
 
-## Decisions for the owner
+## Decisions (2026-11-27)
 
-1. Phase 1 changes `~/.claude/settings.json`, which is outside patstack. Should
-   the plugins be turned off there, or in claude.ai account settings so that
-   every device follows?
-2. Should `social-media-skills` be off by default and on only for posting work?
-3. Should Phase 2 run the measurements, or should the ten candidates move out
-   of core now and come back if something is missing?
-4. Which budget for Phase 2: all 160 runs, Claude Code only, or the language
-   skills only?
+1. **Phase 1:** turn the plugins off in claude.ai account settings, so every
+   device follows. `social-media-skills` is off too, with no project exception.
+   This needs the owner's claude.ai login; the local `~/.claude/settings.json`
+   is not changed.
+2. **Phase 2:** move the candidates out of core now, without measuring first,
+   and bring back any skill that turns out to be missed. Nine moved to
+   `build-and-ship`: `golang`, `python-projects`, `typescript`,
+   `react-and-nextjs`, `build-apis`, `build-and-fix-auth`, `postgres`,
+   `improve-performance` and `plan-and-implement-changes`. Core is now 18.
+   `define-requirements` stays in core, because the global instructions send
+   `grill-me` and `grill-with-docs` requests to it.
+3. **Runs:** none. With the move already decided, an A/B run no longer gates
+   anything, and everyday use is a better test of what is missed than a few
+   synthetic tasks. To bring a skill back, add it to `profiles/core.txt`,
+   regenerate with `scripts/stack-catalog.py`, update the core count in the
+   tests, and redeploy. For one task only, `subsets apply --build-and-ship` or
+   `find-and-load-skills` reaches it without a change.
+4. Phases 3 and 4 are not started.

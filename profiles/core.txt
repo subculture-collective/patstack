@@ -1,28 +1,19 @@
-# Everyday repository work, debugging, delivery, web/API changes, documentation and basic operations.
+# Everyday repository work, debugging, delivery, documentation and basic operations.
 bash-scripts
-build-and-fix-auth
 build-and-fix-ci
-build-apis
 create-subcult-branding
 define-requirements
 find-and-load-skills
 fix-bugs
-golang
 handoff-and-recall-work
 hillclimb
-improve-performance
 investigate-code
 manage-deployment-secrets
 manage-git-and-prs
 manage-roadmaps-and-issues
-plan-and-implement-changes
-postgres
-python-projects
-react-and-nextjs
 research-with-sources
 review-code-changes
 style-web-ui
-typescript
 verify-implementation
 write-and-revise-nonfiction
 write-plainly

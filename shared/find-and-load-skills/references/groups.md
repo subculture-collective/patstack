@@ -6,7 +6,7 @@ needed procedure at a time; selecting a set is not required for lookup.
 
 | Stack | Task |
 |---|---|
-| `core` | Everyday repository work, debugging, delivery, web/API changes, documentation and basic operations. |
+| `core` | Everyday repository work, debugging, delivery, documentation and basic operations. |
 | `build-agent-tools` | Build and configure agents, MCP servers, CLIs, retrieval, evaluations and development environments. |
 | `build-and-ship` | Take a feature from understanding and design through implementation, review, tests and a PR. |
 | `creative-production` | Plan and produce visual, audio, video or slide material with a coherent voice and delivery format. |
