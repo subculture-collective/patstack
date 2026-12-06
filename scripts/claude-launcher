@@ -13,4 +13,12 @@ if [[ -z "$claude_executable" ]]; then
   printf '%s\n' 'Could not resolve an installed Claude executable; install it with: mise use -g claude' >&2
   exit 1
 fi
+# Claude Code's shell snapshot runs its embedded ugrep (grep) and bfs (find) by argv[0]
+# and falls back to this path once the versioned executable it recorded is removed.
+# A script loses argv[0], so restore it from those calls' fixed leading arguments.
+# The embedded rg passes the caller's arguments unchanged and cannot be recognised here.
+case "${1-} ${2-}" in
+  '-G --ignore-files') exec -a ugrep "$claude_executable" "$@" ;;
+  '-S dfs') exec -a bfs "$claude_executable" "$@" ;;
+esac
 exec "$claude_executable" "$@"
