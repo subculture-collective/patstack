@@ -6,7 +6,8 @@ started from it is still running. A Claude Code session then loses its Grep tool
 because Claude Code starts its own executable as `rg`. This runs
 `mise upgrade --no-prune` with the given arguments, then uninstalls each replaced
 version unless a process's executable or command line is inside it. Kept versions
-are recorded, and a later run uninstalls them once nothing uses them.
+are recorded, and a later run uninstalls them once nothing uses them. A dry run
+shows the upgrade without scheduling any removal.
 """
 import json
 import os
@@ -16,7 +17,7 @@ import sys
 
 PROC = Path('/proc')
 STATE = Path(os.environ.get('XDG_STATE_HOME') or Path.home() / '.local/state') / 'mise-upgrade-keep-running/kept.json'
-PASS_THROUGH = {'-n', '--dry-run', '--dry-run-code', '-i', '--interactive', '-h', '--help'}
+NO_CLEANUP = {'-n', '--dry-run', '--dry-run-code', '-h', '--help'}
 
 
 def active():
@@ -48,10 +49,11 @@ def in_use(paths, proc=PROC):
 
 
 def main(args):
-    if PASS_THROUGH.intersection(args):
-        return subprocess.run(['mise', 'upgrade', *args]).returncode
+    upgrade = ['mise', 'upgrade', '--no-prune', *[a for a in args if a != '--prune']]
+    if NO_CLEANUP.intersection(args):
+        return subprocess.run(upgrade).returncode
     before = active()
-    code = subprocess.run(['mise', 'upgrade', '--no-prune', *[a for a in args if a != '--prune']]).returncode
+    code = subprocess.run(upgrade).returncode
     after = active()
     kept = {(tool, version): path for tool, version, path in json.loads(STATE.read_text())} if STATE.exists() else {}
     candidates = {key: path for key, path in {**kept, **before}.items() if key not in after and Path(path).exists()}

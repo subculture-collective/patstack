@@ -81,11 +81,11 @@ class MiseUpgradeKeepRunningTests(unittest.TestCase):
         self.assertEqual(mise.calls, [['upgrade', '--no-prune']])
         self.assertEqual(json.loads(self.state.read_text()), [])
 
-    def test_dry_run_passes_straight_to_mise(self):
+    def test_dry_run_schedules_no_removal_and_cleans_nothing(self):
         mise = FakeMise()
         with patch.object(upgrade.subprocess, 'run', mise):
-            upgrade.main(['--bump', '--dry-run'])
-        self.assertEqual(mise.calls, [['upgrade', '--bump', '--dry-run']])
+            upgrade.main(['--bump', '--prune', '--dry-run'])
+        self.assertEqual(mise.calls, [['upgrade', '--no-prune', '--bump', '--dry-run']])
         self.assertFalse(self.state.exists())
 
 
