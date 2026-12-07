@@ -1,5 +1,8 @@
+import contextlib
 import importlib.util
+import io
 import json
+import re
 import shutil
 import tempfile
 import unittest
@@ -38,14 +41,20 @@ class PublicEditionTest(unittest.TestCase):
             for name in config['skills']:
                 (target / 'skills' / name).mkdir(parents=True)
                 (target / 'skills' / name / 'LICENSE').write_text('MIT License\n')
+            # A synthetic probe: real fleet names or addresses would end up in CI logs.
+            probe = 'Subsets'
+            rule = next(i for i, p in enumerate(config['forbidden']) if re.search(p, probe))
             leak = edition.source_dir(config['skills'][0]) / 'leak-probe.md'
+            stderr = io.StringIO()
             try:
-                leak.write_text('ssh onnwee@10.0.0.50\n')
-                with self.assertRaises(SystemExit):
+                leak.write_text(f'See the {probe} list.\n')
+                with self.assertRaises(SystemExit), contextlib.redirect_stderr(stderr):
                     edition.export(target, check_only=True)
             finally:
                 leak.unlink()
             self.assertFalse((target / '.skills-export').exists())
+            self.assertIn(f'leak-probe.md:1: matches forbidden rule {rule} ', stderr.getvalue())
+            self.assertNotIn(probe, stderr.getvalue())
 
 
 if __name__ == '__main__':

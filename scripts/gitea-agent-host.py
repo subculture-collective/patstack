@@ -16,6 +16,7 @@ import time
 
 URL = "https://git.subcult.tv"
 LOGIN = "subcult-agent"
+PROACTIVE_AUTH_KEY = f"http.{URL}/.proactiveAuth"
 PATTERNS = [
     "https://git.subcult.tv/**", "git@git.subcult.tv:**",
     "git@ssh.git.subcult.tv:**", "ssh://git@git.subcult.tv/**",
@@ -53,6 +54,21 @@ def global_gitconfig(home, config_home):
     """The file `git config --global` edits: ~/.gitconfig unless only the XDG file exists."""
     xdg = config_home / "git/config"
     return xdg if not (home / ".gitconfig").exists() and xdg.exists() else home / ".gitconfig"
+
+
+def proactive_auth(home, config_home):
+    """Send the agent credential with the first request, so Gitea logs no 401 challenge."""
+    key = PROACTIVE_AUTH_KEY
+    if run(["git", "config", "--global", "--get", key], allowed=(0, 1)).strip() == "basic":
+        return None
+    path = global_gitconfig(home, config_home)
+    backup = None
+    if path.exists():
+        backup = path.with_name(path.name + time.strftime(".before-proactive-auth-%Y%m%d"))
+        if not backup.exists():
+            shutil.copy2(path, backup)
+    run(["git", "config", "--global", key, "basic"])
+    return str(backup) if backup else None
 
 
 def api(tea, path, explicit=True, cwd=None):
@@ -95,16 +111,22 @@ def verify(tea, require_repository_context=True):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["apply", "normalize", "rotate", "verify"])
+    parser.add_argument("mode", choices=["apply", "normalize", "rotate", "transport", "verify"])
     parser.add_argument("--tea", required=True)
     args = parser.parse_args()
     os.umask(0o077)
     if args.mode == "verify":
         print(json.dumps(verify(args.tea)))
         return
-    payload = json.load(sys.stdin)
     home = Path.home()
     config_home = Path(os.environ.get("XDG_CONFIG_HOME", str(home / ".config")))
+    if args.mode == "transport":
+        # Needs no token: only the Git transport setting for git.subcult.tv.
+        backup = proactive_auth(home, config_home)
+        value = run(["git", "config", "--global", "--get", PROACTIVE_AUTH_KEY]).strip()
+        print(json.dumps({"proactive_auth": value, "backup": backup}))
+        return
+    payload = json.load(sys.stdin)
     tea_config = config_home / "tea/config.yml"
     if sys.platform == "darwin" and not os.environ.get("XDG_CONFIG_HOME"):
         tea_config = home / "Library/Application Support/tea/config.yml"
@@ -243,6 +265,7 @@ def main():
          "!XDG_CONFIG_HOME=" + shlex.quote(str(identity)) + " " +
          shlex.quote(args.tea) + " login helper"])
     run(["git", "config", "--global", f"credential.{URL}.username", LOGIN])
+    run(["git", "config", "--global", PROACTIVE_AUTH_KEY, "basic"])
     include = identity / "gitea.gitconfig"
     guidance = identity / "GITEA.md"
     backup(include)

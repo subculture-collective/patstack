@@ -93,10 +93,12 @@ def export(target, check_only=False):
                     new = new.replace(before, after)
             if new != text:
                 path.write_text(new)
-            for pattern in forbidden:
+            # Name the rule, not the matched text: CI logs must not repeat a leak.
+            for rule, pattern in enumerate(forbidden):
                 for match in pattern.finditer(new):
                     line = new.count('\n', 0, match.start()) + 1
-                    errors.append(f'{path.relative_to(staged)}:{line}: forbidden {match.group(0)!r}')
+                    errors.append(f'{path.relative_to(staged)}:{line}: matches forbidden rule {rule} '
+                                  'in catalog/public-edition.json')
     if errors:
         shutil.rmtree(staged)
         print('\n'.join(errors), file=sys.stderr)

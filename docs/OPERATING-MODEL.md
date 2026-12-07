@@ -180,8 +180,13 @@ before-state backups and hashes. It receives the device token and instruction
 text through stdin; never put tokens in arguments or repository files. The
 `apply` stage retains existing logins, sets the agent default, installs an
 isolated Git helper, replaces only Gitea SSH URL redirects with HTTPS, and adds
-conditional Gitea author settings. On macOS, the ordinary tea configuration is
-under `~/Library/Application Support/tea/` unless XDG configuration overrides it.
+conditional Gitea author settings. It also sets `http.proactiveAuth=basic` for
+git.subcult.tv, so Git sends the agent credential with its first request instead
+of drawing a 401 challenge on every fetch. The `transport` stage applies only that
+setting, needs no token, and backs up the global Git configuration first; run it
+on a host that already has the agent default. On macOS, the ordinary tea
+configuration is under `~/Library/Application Support/tea/` unless XDG
+configuration overrides it.
 
 The `normalize` stage receives a parsed tea configuration with the agent login
 first and the current file hash, refuses a changed file, preserves the other
