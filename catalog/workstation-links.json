@@ -58,6 +58,7 @@
     "/home/onnwee/.claude/skills/digest-distiller": "/home/onnwee/.agents/skills/digest-distiller",
     "/home/onnwee/.claude/skills/web-lookup": "/home/onnwee/.agents/skills/web-lookup",
     "/home/onnwee/.local/bin/claude": "/home/onnwee/Work/Tools/patstack/scripts/claude-launcher",
+    "/home/onnwee/.local/bin/mise-upgrade-keep-running": "/home/onnwee/Work/Tools/patstack/scripts/mise-upgrade-keep-running.py",
     "/home/onnwee/.claude/skills/t3-repo-onboard": "/home/onnwee/.codex/skills/t3-repo-onboard",
     "/home/onnwee/.claude/skills/stripe-billing-guard": "/home/onnwee/.codex/skills/stripe-billing-guard",
     "/home/onnwee/.claude/skills/skill-stack-router": "/home/onnwee/.agents/skills/skill-stack-router"
