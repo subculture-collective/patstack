@@ -17,5 +17,9 @@ and removes its container when the client goes away; containers left by a
 killed wrapper are removed at the next start. Find strays with
 `docker ps --filter label=tv.subcult.fleet-mcp=postgres` on NUC.
 
+The Postgres server also exits on request methods its MCP library does not
+know, such as the `server/discover` request Copilot CLI sends before
+`initialize`. The wrapper answers those requests with "method not found".
+
 Gitea runs with the same write access `tea` has as `subcult-agent`. Add `-r`
 (read-only) to its `execve` arguments to limit it to reads.
