@@ -72,6 +72,12 @@
       "args": [
         "{home}/.local/share/fleet-mcp/postgres"
       ]
+    },
+    "cloudflare": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "{home}/.local/share/fleet-mcp/cloudflare"
+      ]
     }
   },
   "hostMcpOverrides": {
