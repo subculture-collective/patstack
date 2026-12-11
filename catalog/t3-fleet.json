@@ -5,7 +5,8 @@
     "almaz",
     "nuc",
     "soyuz",
-    "sputnik"
+    "sputnik",
+    "buran"
   ],
   "hostHomes": {
     "soyuz": "/Users/onnwee"
@@ -31,14 +32,8 @@
         "@upstash/context7-mcp@4.4.1"
       ]
     },
-    "CrowdReply": {
-      "url": "https://mcp.crowdreply.io/mcp/client"
-    },
     "buffer": {
       "url": "https://mcp.buffer.com/mcp"
-    },
-    "clera": {
-      "url": "https://mcp.getclera.com"
     }
   },
   "hostMcpOverrides": {
