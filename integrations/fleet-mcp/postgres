@@ -12,7 +12,12 @@ on NUC over SSH. `--install` pulls the image on NUC.
 The server ignores end of input, so this script forwards input itself and
 removes its named container when input ends or a signal arrives. Containers
 whose wrapper died without cleaning up are removed at the next start.
+
+The server exits on any request method its MCP library does not know, such as
+the `server/discover` request Copilot CLI sends first. This script answers
+those requests with "method not found" instead of forwarding them.
 """
+import json
 import os
 from pathlib import Path
 import signal
@@ -29,6 +34,9 @@ ROLE = 'mcp_monitor'
 PASSWORD = Path.home() / '.config/fleet-mcp/pg17-apps-mcp-monitor'
 LABEL = 'tv.subcult.fleet-mcp=postgres'
 OWNER = 'tv.subcult.fleet-mcp.pid'
+KNOWN = {'initialize', 'ping', 'completion/complete', 'logging/setLevel', 'prompts/get', 'prompts/list',
+         'resources/list', 'resources/templates/list', 'resources/read', 'resources/subscribe',
+         'resources/unsubscribe', 'tools/call', 'tools/list'}
 
 if socket.gethostname().split('.')[0] != 'nuc':
     os.execvp('ssh', ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', 'nuc',
@@ -58,6 +66,18 @@ server = subprocess.Popen(['docker', 'run', '--rm', '-i', '--init', '--name', na
                           stdin=subprocess.PIPE, env={**os.environ, 'DATABASE_URI': uri})
 
 
+def unknown_request(line):
+    try:
+        message = json.loads(line)
+    except ValueError:
+        return False
+    if not isinstance(message, dict) or 'id' not in message or message.get('method') in KNOWN | {None}:
+        return False
+    reply = {'jsonrpc': '2.0', 'id': message['id'], 'error': {'code': -32601, 'message': 'Method not found'}}
+    os.write(1, (json.dumps(reply) + '\n').encode())
+    return True
+
+
 def stop(*_):
     subprocess.run(['docker', 'rm', '-f', name], capture_output=True)
     os._exit(0)
@@ -67,9 +87,10 @@ for sig in (signal.SIGTERM, signal.SIGHUP, signal.SIGINT):
     signal.signal(sig, stop)
 threading.Thread(target=lambda: os._exit(server.wait()), daemon=True).start()
 try:
-    while data := os.read(0, 65536):
-        server.stdin.write(data)
-        server.stdin.flush()
+    while line := sys.stdin.buffer.readline():
+        if not unknown_request(line):
+            server.stdin.write(line)
+            server.stdin.flush()
 except OSError:
     pass
 stop()
