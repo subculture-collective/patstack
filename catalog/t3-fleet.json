@@ -28,8 +28,9 @@
     "codex",
     "claude",
     "copilot",
-    "cursor",
-    "opencode"
+    "opencode",
+    "antigravity",
+    "antigravity-ide"
   ],
   "retiredMcpServers": [
     "CrowdReply",
@@ -51,8 +52,7 @@
       "clients": [
         "codex",
         "claude",
-        "copilot",
-        "cursor"
+        "copilot"
       ]
     },
     "gitea": {
@@ -64,7 +64,9 @@
         "codex",
         "claude",
         "copilot",
-        "opencode"
+        "opencode",
+        "antigravity",
+        "antigravity-ide"
       ]
     },
     "postgres": {

@@ -36,17 +36,22 @@ CLIENTS = {
     'copilot': ('.copilot/mcp-config.json', 'mcpServers'),
     'cursor': ('.cursor/mcp.json', 'mcpServers'),
     'opencode': ('.config/opencode/opencode.json', 'mcp'),
+    # T3 links the first into its Antigravity profile; its Tools page reads the second.
+    'antigravity': ('.gemini/config/mcp_config.json', 'mcpServers'),
+    'antigravity-ide': ('.gemini/antigravity/mcp_config.json', 'mcpServers'),
 }
-# Codex and Claude configs are created when missing and must match the source.
-# The other clients are managed only where their config already exists, and a
-# server name they already define is left to its local owner.
-STRICT = ('codex', 'claude')
+# Codex, Claude and Antigravity configs are created when missing and must match
+# the source. The other clients are managed only where their config already
+# exists, and a server name they already define is left to its local owner.
+STRICT = ('codex', 'claude', 'antigravity', 'antigravity-ide')
 
 
 def render(client, spec):
     spec = {k: v for k, v in spec.items() if k != 'clients'}
     if client in ('codex', 'cursor'):
         return spec
+    if client.startswith('antigravity'):
+        return {'serverUrl': spec['url']} if 'url' in spec else spec
     if client in ('claude', 'copilot'):
         entry = {'type': 'http', **spec} if 'url' in spec else {'type': 'stdio', **spec}
         return {**entry, 'tools': ['*']} if client == 'copilot' else entry
@@ -66,7 +71,7 @@ def read_servers(home, client):
 
 
 def wanted_servers(payload, client):
-    default = payload.get('mcpClients') or STRICT
+    default = payload.get('mcpClients') or ('codex', 'claude')
     return {name: spec for name, spec in payload['mcpServers'].items() if client in spec.get('clients', default)}
 
 
