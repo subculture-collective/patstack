@@ -93,7 +93,9 @@ def notify(problems):
     if not (url and token):
         return False
     request = urllib.request.Request(url.rstrip('/') + '/homelab', data='\n'.join(problems).encode(), method='POST',
-                                     headers={'Authorization': 'Bearer ' + token, 'Title': 'T3 link mesh needs attention', 'Tags': 'link'})
+                                     headers={'Authorization': 'Bearer ' + token, 'Title': 'T3 link mesh needs attention', 'Tags': 'link',
+                                              # Cloudflare refuses urllib's default user agent (error 1010).
+                                              'User-Agent': 't3-links'})
     urllib.request.urlopen(request, timeout=20).read()
     return True
 
