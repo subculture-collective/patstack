@@ -121,6 +121,62 @@ class FleetDeploymentTests(unittest.TestCase):
         (self.home / '.claude.json').write_text(json.dumps({'mcpServers': {'docs': {'type': 'http', 'url': 'https://example.com/mcp'}}}))
         self.run_stage('plan')
 
+    def test_manages_other_clients_only_where_configured(self):
+        self.payload['mcpClients'] = ['codex', 'claude', 'copilot', 'cursor', 'opencode']
+        self.payload['mcpServers']['tool'] = {'command': 'run-tool', 'args': ['--stdio'], 'env': {'MODE': 'x'}}
+        copilot = self.home / '.copilot/mcp-config.json'
+        copilot.parent.mkdir()
+        copilot.write_text(json.dumps({'mcpServers': {'docs': {'type': 'stdio', 'command': 'local-docs', 'tools': ['*']}}}))
+        cursor = self.home / '.cursor/mcp.json'
+        cursor.parent.mkdir()
+        cursor.write_text('{}')
+        self.run_stage('plan'); self.run_stage('apply'); self.run_stage('verify')
+        servers = json.loads(copilot.read_text())['mcpServers']
+        self.assertEqual(servers['docs']['command'], 'local-docs')
+        self.assertEqual(servers['tool'], {'type': 'stdio', 'command': 'run-tool', 'args': ['--stdio'], 'env': {'MODE': 'x'}, 'tools': ['*']})
+        self.assertEqual(json.loads(cursor.read_text())['mcpServers']['docs'], {'url': 'https://example.com/mcp'})
+        self.assertFalse((self.home / '.config/opencode/opencode.json').exists())
+
+    def test_renders_opencode_entries(self):
+        self.assertEqual(fleet.render('opencode', {'url': 'https://example.com/mcp'}), {'type': 'remote', 'url': 'https://example.com/mcp', 'enabled': True})
+        self.assertEqual(fleet.render('opencode', {'command': 'run', 'args': ['a'], 'env': {'K': 'v'}, 'clients': ['opencode']}),
+                         {'type': 'local', 'command': ['run', 'a'], 'enabled': True, 'environment': {'K': 'v'}})
+
+    def test_server_clients_limit_where_it_is_added(self):
+        self.payload['mcpClients'] = ['codex', 'claude', 'copilot']
+        self.payload['mcpServers']['docs']['clients'] = ['codex']
+        copilot = self.home / '.copilot/mcp-config.json'
+        copilot.parent.mkdir()
+        copilot.write_text('{}')
+        self.run_stage('plan'); self.run_stage('apply'); self.run_stage('verify')
+        self.assertIn('example.com/mcp', (self.home / '.codex/config.toml').read_text())
+        self.assertEqual(json.loads(copilot.read_text()), {})
+
+    def test_removes_retired_servers_from_every_client(self):
+        self.payload['mcpClients'] = ['codex', 'claude', 'copilot', 'opencode']
+        self.payload['retiredMcpServers'] = ['old']
+        codex = self.home / '.codex/config.toml'
+        codex.parent.mkdir()
+        codex.write_text('model = "keep"\n\n[mcp_servers."old"]\nurl = "https://old.example/mcp"\n\n[mcp_servers.old.env]\nA = "1"\n\n[mcp_servers.keep]\ncommand = "k"\n')
+        (self.home / '.claude.json').write_text(json.dumps({'mcpServers': {'old': {'type': 'http', 'url': 'https://old.example/mcp'}}}))
+        copilot = self.home / '.copilot/mcp-config.json'
+        copilot.parent.mkdir()
+        copilot.write_text(json.dumps({'mcpServers': {'old': {'type': 'http', 'url': 'https://old.example/mcp'}}}))
+        opencode = self.home / '.config/opencode/opencode.json'
+        opencode.parent.mkdir(parents=True)
+        opencode.write_text(json.dumps({'mcp': {'old': {'type': 'remote', 'url': 'https://old.example/mcp'}}, 'theme': 'x'}))
+        self.run_stage('plan'); self.run_stage('apply'); self.run_stage('verify')
+        text = codex.read_text()
+        self.assertNotIn('old', text)
+        self.assertIn('model = "keep"', text)
+        self.assertIn('[mcp_servers.keep]', text)
+        self.assertNotIn('old', json.loads((self.home / '.claude.json').read_text())['mcpServers'])
+        self.assertNotIn('old', json.loads(copilot.read_text())['mcpServers'])
+        self.assertEqual(json.loads(opencode.read_text())['theme'], 'x')
+        self.assertNotIn('old', json.loads(opencode.read_text())['mcp'])
+        backups = list((self.home / '.local/state/t3-fleet').glob('*/before/.copilot/mcp-config.json'))
+        self.assertIn('old.example', backups[0].read_text())
+
     def test_verify_without_plan_explains(self):
         with self.assertRaisesRegex(RuntimeError, 'run plan first'):
             self.run_stage('verify')

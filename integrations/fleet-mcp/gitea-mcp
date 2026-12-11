@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Run Gitea's MCP server over stdio as the fleet agent account.
+
+Downloads the pinned gitea-mcp release once and checks its SHA-256. The
+subcult-agent token is read from the isolated tea configuration and passed in
+the environment, so it never appears in arguments or client configuration.
+`--install` only downloads.
+"""
+import hashlib
+import io
+import json
+import os
+import platform
+import re
+import subprocess
+import sys
+import tarfile
+from pathlib import Path
+
+VERSION = '1.13.0'
+ASSETS = {
+    ('Linux', 'x86_64'): ('gitea-mcp_Linux_x86_64.tar.gz', '23383ad6adbb7a8a6a848ac736c07de19417d26311c3581160b356db01b3366d'),
+    ('Darwin', 'arm64'): ('gitea-mcp_Darwin_arm64.tar.gz', 'fda31129ccae6c057ea29ffb14c51fe7d76ac965b25296949d02a74b08b8eaec'),
+}
+HOST = 'https://git.subcult.tv'
+LOGIN = 'subcult-agent'
+TEA_CONFIG = Path.home() / '.config/agent-identity/tea/config.yml'
+BINARY = Path.home() / '.cache/fleet-mcp' / f'gitea-mcp-{VERSION}' / 'gitea-mcp'
+
+
+def install():
+    if BINARY.exists():
+        return
+    asset, digest = ASSETS[(platform.system(), platform.machine())]
+    url = f'https://gitea.com/gitea/gitea-mcp/releases/download/v{VERSION}/{asset}'
+    data = subprocess.run(['curl', '-sfL', '--max-time', '120', url], capture_output=True, check=True).stdout
+    if hashlib.sha256(data).hexdigest() != digest:
+        sys.exit(f'gitea-mcp: checksum mismatch for {asset}')
+    with tarfile.open(fileobj=io.BytesIO(data)) as archive:
+        content = archive.extractfile('gitea-mcp').read()
+    BINARY.parent.mkdir(parents=True, exist_ok=True)
+    temp = BINARY.with_name('gitea-mcp.partial')
+    temp.write_bytes(content)
+    temp.chmod(0o755)
+    os.replace(temp, BINARY)
+
+
+def logins(text):
+    try:
+        return json.loads(text)['logins']
+    except ValueError:  # tea also writes YAML
+        found = []
+        for line in text.splitlines():
+            match = re.match(r'\s*(-\s+)?(\w+):\s*"?([^"]*?)"?\s*$', line)
+            if not match:
+                continue
+            if match.group(1):
+                found.append({})
+            if found:
+                found[-1][match.group(2)] = match.group(3)
+        return found
+
+
+def token():
+    for login in logins(TEA_CONFIG.read_text()):
+        if login.get('name') == LOGIN and login.get('url', '').rstrip('/') == HOST and login.get('token'):
+            return login['token']
+    sys.exit(f'gitea-mcp: no {LOGIN} login for {HOST} in {TEA_CONFIG}')
+
+
+install()
+if sys.argv[1:] == ['--install']:
+    sys.exit(0)
+os.execve(BINARY, [str(BINARY), '-t', 'stdio'], {**os.environ, 'GITEA_HOST': HOST, 'GITEA_ACCESS_TOKEN': token()})

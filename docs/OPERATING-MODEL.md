@@ -261,3 +261,19 @@ Claude Code. Native client installers own deployed caches; the product owns its
 MCP runtime. Use the bounded fleet installer and manifest described in
 [Tadooer assistant installation](TADOOER-ASSISTANTS.md). Authentication is a
 separate check requiring a scoped token stored privately on the device.
+
+## Fleet MCP servers and T3 links
+
+`catalog/t3-fleet.json` lists the MCP servers every fleet host gets, and
+`scripts/t3-fleet.py` deploys them with the shared skills: run `plan --host
+<host>`, then `apply` and `verify`. Codex and Claude configs are created when
+missing and must match the catalog. Copilot, Cursor and OpenCode configs are
+managed only where they already exist, and a server name such a client already
+defines stays with its local owner. A server's `clients` list limits where it
+is added; names in `retiredMcpServers` are removed from every client. T3's own
+server-level MCP list stays empty.
+
+`integrations/fleet-mcp/` holds wrappers for servers that need a credential
+and deploys to `~/.local/share/fleet-mcp`; its README names each credential
+file. `scripts/t3-links/` checks and renews the T3 agent-link mesh daily from
+Kvant and reports gaps to ntfy.

@@ -1,0 +1,12 @@
+[Unit]
+Description=Check and renew T3 agent links across the fleet
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=onnwee
+EnvironmentFile=/etc/ntfy-publisher/env
+ExecStart=/usr/bin/python3 /home/onnwee/.local/share/t3-links/t3-links.py
+UMask=0077
+TimeoutStartSec=20min
