@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Run Cloudflare's API MCP server (https://mcp.cloudflare.com/mcp) over stdio.
+
+mcp-remote bridges stdio to the remote server and sends a Cloudflare API token
+as a bearer header. The token lives in ~/.config/fleet-mcp/cloudflare-api-token
+(mode 600) and reaches mcp-remote through the environment, never arguments.
+`--install` warms the npm cache.
+"""
+import os
+import shutil
+import sys
+from pathlib import Path
+
+VERSION = '0.18.1'
+URL = 'https://mcp.cloudflare.com/mcp'
+HOME = Path.home()
+TOKEN = HOME / '.config/fleet-mcp/cloudflare-api-token'
+
+candidates = [shutil.which('npx'), *map(str, sorted(HOME.glob('.local/share/mise/installs/node/*/bin/npx'), reverse=True)), '/usr/bin/npx']
+npx = next((c for c in candidates if c and os.access(c, os.X_OK)), None)
+if not npx:
+    sys.exit('cloudflare-mcp: npx not found')
+env = {**os.environ, 'PATH': os.path.dirname(npx) + os.pathsep + os.environ.get('PATH', '')}
+if sys.argv[1:] == ['--install']:
+    os.execve(npx, [npx, '-y', '--package', f'mcp-remote@{VERSION}', '--', 'node', '-e', '0'], env)
+if not TOKEN.exists():
+    sys.exit(f'cloudflare-mcp: no API token at {TOKEN}; create a read-only Cloudflare API token and save it there (mode 600)')
+env['CLOUDFLARE_MCP_AUTH'] = 'Bearer ' + TOKEN.read_text().strip()
+os.execve(npx, [npx, '-y', f'mcp-remote@{VERSION}', URL, '--header', 'Authorization:${CLOUDFLARE_MCP_AUTH}'], env)

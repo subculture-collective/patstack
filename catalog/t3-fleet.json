@@ -18,8 +18,22 @@
     "skills",
     "shared"
   ],
+  "fleetDirectories": {
+    "integrations/fleet-mcp": ".local/share/fleet-mcp"
+  },
   "claudeAccountManaged": [
     "buffer"
+  ],
+  "mcpClients": [
+    "codex",
+    "claude",
+    "copilot",
+    "cursor",
+    "opencode"
+  ],
+  "retiredMcpServers": [
+    "CrowdReply",
+    "clera"
   ],
   "mcpServers": {
     "openaiDeveloperDocs": {
@@ -33,7 +47,31 @@
       ]
     },
     "buffer": {
-      "url": "https://mcp.buffer.com/mcp"
+      "url": "https://mcp.buffer.com/mcp",
+      "clients": [
+        "codex",
+        "claude",
+        "copilot",
+        "cursor"
+      ]
+    },
+    "gitea": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "{home}/.local/share/fleet-mcp/gitea-mcp"
+      ],
+      "clients": [
+        "codex",
+        "claude",
+        "copilot",
+        "opencode"
+      ]
+    },
+    "postgres": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "{home}/.local/share/fleet-mcp/postgres"
+      ]
     }
   },
   "hostMcpOverrides": {
