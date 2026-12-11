@@ -266,14 +266,18 @@ separate check requiring a scoped token stored privately on the device.
 
 `catalog/t3-fleet.json` lists the MCP servers every fleet host gets, and
 `scripts/t3-fleet.py` deploys them with the shared skills: run `plan --host
-<host>`, then `apply` and `verify`. Codex and Claude configs are created when
-missing and must match the catalog. Copilot, Cursor and OpenCode configs are
-managed only where they already exist, and a server name such a client already
-defines stays with its local owner. A server's `clients` list limits where it
+<host>`, then `apply` and `verify`. Codex, Claude and Antigravity configs are
+created when missing and must match the catalog. Antigravity has two files:
+T3 links `~/.gemini/config/mcp_config.json` into its Antigravity profile, and
+T3's Tools page reads `~/.gemini/antigravity/mcp_config.json`. Copilot and
+OpenCode configs are managed only where they already exist, and a server name
+such a client already defines stays with its local owner. Grok Build (Cursor)
+is turned off, so `~/.cursor/mcp.json` is no longer a client. A server's `clients` list limits where it
 is added; names in `retiredMcpServers` are removed from every client. T3's own
 server-level MCP list stays empty.
 
 `integrations/fleet-mcp/` holds wrappers for servers that need a credential
 and deploys to `~/.local/share/fleet-mcp`; its README names each credential
-file. `scripts/t3-links/` checks and renews the T3 agent-link mesh daily from
+file. Deploy wrapper changes without `--additive`, which keeps a differing
+folder in place. `scripts/t3-links/` checks and renews the T3 agent-link mesh daily from
 Kvant and reports gaps to ntfy.

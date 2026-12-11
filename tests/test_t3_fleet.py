@@ -137,6 +137,18 @@ class FleetDeploymentTests(unittest.TestCase):
         self.assertEqual(json.loads(cursor.read_text())['mcpServers']['docs'], {'url': 'https://example.com/mcp'})
         self.assertFalse((self.home / '.config/opencode/opencode.json').exists())
 
+    def test_creates_antigravity_configs(self):
+        self.payload['mcpClients'] = ['codex', 'claude', 'antigravity', 'antigravity-ide']
+        self.payload['mcpServers']['tool'] = {'command': 'run-tool', 'args': ['--stdio'], 'env': {'MODE': 'x'}}
+        profile = self.home / '.gemini/config/mcp_config.json'
+        profile.parent.mkdir(parents=True)
+        profile.write_text('')
+        self.run_stage('plan'); self.run_stage('apply'); self.run_stage('verify')
+        for path in (profile, self.home / '.gemini/antigravity/mcp_config.json'):
+            self.assertEqual(json.loads(path.read_text())['mcpServers'], {
+                'docs': {'serverUrl': 'https://example.com/mcp'},
+                'tool': {'command': 'run-tool', 'args': ['--stdio'], 'env': {'MODE': 'x'}}})
+
     def test_renders_opencode_entries(self):
         self.assertEqual(fleet.render('opencode', {'url': 'https://example.com/mcp'}), {'type': 'remote', 'url': 'https://example.com/mcp', 'enabled': True})
         self.assertEqual(fleet.render('opencode', {'command': 'run', 'args': ['a'], 'env': {'K': 'v'}, 'clients': ['opencode']}),
