@@ -280,4 +280,6 @@ server-level MCP list stays empty.
 and deploys to `~/.local/share/fleet-mcp`; its README names each credential
 file. Deploy wrapper changes without `--additive`, which keeps a differing
 folder in place. `scripts/t3-links/` checks and renews the T3 agent-link mesh daily from
-Kvant and reports gaps to ntfy.
+Kvant and reports gaps to ntfy. `scripts/tailnet-serve/` checks daily from Kvant for
+Tailscale Serve entries whose target no longer answers and Linux hosts whose
+Tailscale operator is not `onnwee`, and reports them to ntfy.
