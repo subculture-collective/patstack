@@ -57,10 +57,10 @@ After two failed attempts at the same symptom, stop retrying the same fix. Gathe
 
 ## Serve development work on the tailnet
 
-I often check work from my phone or another computer, where `localhost` links do not open. When you start a dev server, preview build or anything else I might open in a browser, bind it to the host's Tailscale address (`tailscale ip -4`) and give me `http://<host>.mooneye-mintaka.ts.net:<port>`. Fetch that URL yourself before you hand it over; a server that checks the Host header (Vite's `server.allowedHosts`, for example) must allow the tailnet name. Keep it on the tailnet: use `0.0.0.0` or Tailscale Funnel only when I ask, and leave existing `tailscale serve` entries alone.
+I often check work from my phone or another computer, where `localhost` links do not open. When you start a dev server, preview build or anything else I might open in a browser, keep it on `127.0.0.1` and publish it with `tailscale serve --bg --https=<port> http://127.0.0.1:<port>`. Fetch the `https://<host>.mooneye-mintaka.ts.net:<port>` URL it prints before you give it to me; a server that checks the Host header (Vite's `server.allowedHosts`, for example) must allow the tailnet name. When you stop the server, remove the entry with `tailscale serve --https=<port> off`. Keep it on the tailnet: use `0.0.0.0` or Tailscale Funnel only when I ask, and leave `tailscale serve` entries you did not create alone.
 
 - Bad: "Running at http://localhost:5173."
-- Good: "Running at http://kvant.mooneye-mintaka.ts.net:5173 (returns 200)."
+- Good: "Running at https://kvant.mooneye-mintaka.ts.net:5173 (returns 200)."
 
 ## Processes, secrets and shared machines
 
