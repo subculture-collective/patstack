@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Tailscale Serve and operator check
+
+[Timer]
+OnCalendar=*-*-* 09:45:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

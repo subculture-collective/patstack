@@ -1,0 +1,12 @@
+[Unit]
+Description=Check Tailscale Serve entries and the Tailscale operator across the fleet
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=onnwee
+EnvironmentFile=/etc/ntfy-publisher/env
+ExecStart=/usr/bin/python3 /home/onnwee/.local/share/tailnet-serve/tailnet-serve.py
+UMask=0077
+TimeoutStartSec=15min
