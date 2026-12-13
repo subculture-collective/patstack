@@ -55,6 +55,13 @@ Move up one tier when the smaller model fails or its output needs heavy correcti
 
 After two failed attempts at the same symptom, stop retrying the same fix. Gather evidence yourself from logs, network traces, or the real browser or device, then state a hypothesis. Hand me a step only when it needs my hands or credentials, and say which device it is on.
 
+## Serve development work on the tailnet
+
+I often check work from my phone or another computer, where `localhost` links do not open. When you start a dev server, preview build or anything else I might open in a browser, bind it to the host's Tailscale address (`tailscale ip -4`) and give me `http://<host>.mooneye-mintaka.ts.net:<port>`. Fetch that URL yourself before you hand it over; a server that checks the Host header (Vite's `server.allowedHosts`, for example) must allow the tailnet name. Keep it on the tailnet: use `0.0.0.0` or Tailscale Funnel only when I ask, and leave existing `tailscale serve` entries alone.
+
+- Bad: "Running at http://localhost:5173."
+- Good: "Running at http://kvant.mooneye-mintaka.ts.net:5173 (returns 200)."
+
 ## Processes, secrets and shared machines
 
 - Stop only processes you started, by the PID you recorded or a pattern that cannot match your own shell (`pkill -f '[v]ite'`). Never stop a T3 server, editor or another agent's job.
