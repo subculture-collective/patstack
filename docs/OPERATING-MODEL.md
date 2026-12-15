@@ -128,7 +128,10 @@ frontmatter fields the public validator rejects into `metadata`, and applies the
 listed substitutions. It refuses the export if any `forbidden` pattern (fleet
 account names, private hosts and paths) remains. Add a substitution or
 generalize the source when it does. Review the diff in `generic-skills`, run its
-`scripts/validate.py`, open a PR there, and tag a release to publish.
+`scripts/validate.py` and open a PR there. To publish, raise the version in its
+`package.json` in the same PR, merge, and push a `v<version>` tag on `main`: its
+`release.yml` publishes to npm through trusted publishing, with no stored token.
+npm versions cannot be replaced, so read the diff before tagging.
 
 ## Global client instructions
 
