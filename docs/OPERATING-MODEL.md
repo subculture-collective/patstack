@@ -109,7 +109,7 @@ retain their deployer ownership until those deployers can retire old paths.
 
 ## Public edition
 
-`catalog/public-edition.json` lists the 41 skills exported to the
+`catalog/public-edition.json` lists the skills exported to the
 `generic-skills` repository and the `@subcult/patstack` npm package, which
 Subsets offers as its default optional pack. `generic-skills` is the public
 GitHub repository `subculture-collective/generic-skills`, which is its source

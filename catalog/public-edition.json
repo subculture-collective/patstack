@@ -44,6 +44,82 @@
   ],
   "substitutions": [
     [
+      "## Fleet notes\n\n- Capture needs a logged-in desktop session. Kvant is headless; capture on Soyuz (macOS) or Sputnik instead.\n- Sputnik runs Omarchy on Wayland. ",
+      "## Linux notes\n\n- Capture needs a logged-in desktop session; it does not work on a headless host.\n- "
+    ],
+    [
+      "which may fail or return a black image there.",
+      "which may fail or return a black image on Wayland."
+    ],
+    [
+      "On fleet hosts Node is managed by mise:",
+      "For example, with mise:"
+    ],
+    [
+      "(Node via mise on fleet hosts)",
+      "(included with Node.js)"
+    ],
+    [
+      "Since 2026-11-10 every `subculture-collective` organization repository, public or private, takes branches, PRs and issues on GitHub. Its Gitea issues were moved on that date and Gitea issues are turned off; Gitea holds a fast-forward mirror of the code. Each organization repository with active issues has an organization Project named after it, with Status, Priority and Size fields and table, board and roadmap views. Repositories that exist only on Gitea keep their issues on Gitea.",
+      "Publish to the tracker the repository already uses. Check `git remote -v` and the project documentation; ask only when both GitHub and a Gitea host hold open issues."
+    ],
+    [
+      "`scripts/roadmap.py` publishes to GitHub for `subculture-collective/*` repositories and to Gitea otherwise; `--host github|gitea` overrides the choice.",
+      "`scripts/roadmap.py` publishes to GitHub by default; pass `--host gitea` for a Gitea repository."
+    ],
+    [
+      " Never publish to the Gitea copy of an organization repository.",
+      " Never publish to a mirror."
+    ],
+    [
+      "For a `subculture-collective` organization repository, public or private, propose GitHub: its issues moved there on 2026-11-10 and Gitea issues are off. For a repository whose only remote is the Gitea host `git.subcult.tv`, propose Gitea. If the repository is otherwise on GitHub, propose that.",
+      "If a `git remote` points at GitHub, propose GitHub. If it points at a Gitea or Forgejo host, propose Gitea."
+    ],
+    [
+      "issues live in the repo's Gitea Issues on `git.subcult.tv` (",
+      "issues live in the repo's Gitea Issues ("
+    ],
+    [
+      "Find the tracker. Every `subculture-collective` organization repository, public or private, takes issues on GitHub: use `gh issue create`, and add the issue to the repository's Project when it has one. Repositories that exist only on Gitea keep issues on Gitea (`git.subcult.tv`): use `tea issues create --login subcult-agent --repo <owner>/<repo> --title ... --description-file -`. Other GitHub repositories use `gh issue create`.",
+      "Find the tracker with `git remote -v`. On GitHub use `gh issue create`, and add the issue to the repository's Project when it has one. On Gitea or Forgejo use `tea issues create --login <login> --repo <owner>/<repo> --title ... --description-file -`."
+    ],
+    [
+      "(GitHub via `gh` for every organization repository, Gitea via `tea --login subcult-agent` for Gitea-only repositories, Linear, …)",
+      "(GitHub via `gh`, Gitea via `tea --login <login>`, Linear, …)"
+    ],
+    [
+      "(GitHub for organization repositories, Gitea for Gitea-only ones)",
+      "(GitHub or Gitea)"
+    ],
+    [
+      "subculture-collective/* repositories publish to GitHub through `gh api` (gh's active account);\nothers publish to Gitea through `tea api` (pass --login to choose a tea login). --host overrides.",
+      "Publishes to GitHub through `gh api` (gh's active account) by default; with --host gitea,\npublishes to Gitea through `tea api` (pass --login to choose a tea login)."
+    ],
+    [
+      "\"\"\"GitHub for subculture-collective organization repositories, Gitea otherwise, unless --host says.\"\"\"",
+      "\"\"\"GitHub unless --host says otherwise.\"\"\""
+    ],
+    [
+      "host = host or (\"github\" if (repo or \"\").split(\"/\")[0] == \"subculture-collective\" else \"gitea\")",
+      "host = host or \"github\""
+    ],
+    [
+      "tracker: github for subculture-collective/* by default, gitea otherwise",
+      "tracker (default: github)"
+    ],
+    [
+      "These bans exist to keep SUBCULT work distinct,",
+      "These bans exist to keep the work distinct,"
+    ],
+    [
+      "| `create-subcult-branding` | optional | When styling a SUBCULT product that needs its brand tokens or visual direction. |\n",
+      ""
+    ],
+    [
+      "coordinate-parallel-agents [candidate-arena mode](../../../../../../library/skills/coordinate-parallel-agents/references/modes/candidate-arena/guide.md)",
+      "design comparison"
+    ],
+    [
       "- Monitor PR checks on GitHub (`gh`, organization repositories) or Gitea (`tea`, Gitea-only repositories) and fix failures until green.",
       "- Monitor PR checks on GitHub (`gh`) or Gitea (`tea`) and fix failures until green."
     ],
@@ -102,26 +178,6 @@
     [
       "# Gitea-only repositories: shows head and base branches",
       "# Gitea: shows head and base branches"
-    ],
-    [
-      "should become tracker issues (Gitea, or GitHub for public organization repositories): a Roadmap",
-      "should become Gitea issues: a Roadmap"
-    ],
-    [
-      "\n## Where issues live\n\nSince 2026-11-10 every `subculture-collective` organization repository takes branches and PRs on GitHub, and Gitea holds a fast-forward mirror. Issues depend on visibility:\n\n- **Public organization repositories**: new issues go on GitHub, where Issues, Projects and (on products) Discussions are on. Older issues may still be on Gitea until they are moved.\n- **Private organization repositories and repositories that exist only on Gitea**: issues stay on Gitea.\n\n`scripts/roadmap.py` publishes to Gitea only. Use it where issues live on Gitea. For a public organization repository, do not publish to the Gitea copy: check the plan with the script as usual, then create the issues on GitHub with `gh issue create` in the printed order, using the `--preview` bodies, and record order with `Blocked by #n` lines. In a GitHub PR, `Closes #n` refers to GitHub's own issue numbers; link a work issue still on Gitea by its full URL.\n",
-      ""
-    ],
-    [
-      "Find the tracker. Public `subculture-collective` organization repositories take new issues on GitHub: use `gh issue create`. Private organization repositories and repositories that exist only on Gitea keep issues on Gitea (`git.subcult.tv`): use `tea issues create --login subcult-agent --repo <owner>/<repo> --title ... --description-file -`, with the owner and name from the `gitea` remote when `origin` is GitHub. Other GitHub repositories use `gh issue create`.",
-      "Check `git remote -v` to find the tracker. For Gitea or Forgejo, use `tea issues create --login <login> --repo <owner>/<repo> --title ... --description-file -`. For GitHub, use `gh issue create`."
-    ],
-    [
-      "(GitHub via `gh` for public organization repositories, Gitea via `tea --login subcult-agent` for private organization and Gitea-only repositories, Linear, …)",
-      "(Gitea via `tea --login <login>`, GitHub, Linear, …)"
-    ],
-    [
-      "For a public `subculture-collective` organization repository, propose GitHub: new issues go there since 2026-11-10, although older issues may still be on Gitea. For a private organization repository, or one whose only remote is the Gitea host `git.subcult.tv`, propose Gitea. If the repository is otherwise on GitHub, propose that.",
-      "If a `git remote` points at a Gitea or Forgejo host, propose Gitea. If it points at GitHub, propose that."
     ],
     [
       " Organization repositories (`subculture-collective`) take their PRs on GitHub since 2026-11-10.",
@@ -195,7 +251,12 @@
     "estate-config",
     "patstack/(skills|library|shared)",
     "find-and-load-skills",
-    "\\bSubsets\\b"
+    "\\bSubsets\\b",
+    "subculture-collective",
+    "SUBCULT\\b",
+    "create-subcult-branding",
+    "\\.\\./library/skills",
+    "[Ff]leet (hosts?|notes)"
   ],
   "metadataFields": [
     "compatibility"
