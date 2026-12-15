@@ -56,6 +56,33 @@ class PublicEditionTest(unittest.TestCase):
             self.assertIn(f'leak-probe.md:1: matches forbidden rule {rule} ', stderr.getvalue())
             self.assertNotIn(probe, stderr.getvalue())
 
+    def test_license_comes_from_any_earlier_name(self):
+        # Merged skills have several retired names; the published copy may use any of them.
+        config = json.loads((ROOT / 'catalog/public-edition.json').read_text())
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp)
+            (target / 'provenance.json').write_text('{"skills": [], "files": {}}')
+            for name in config['skills']:
+                old = 'pg-plan-reader' if name == 'postgres' else name
+                (target / 'skills' / old).mkdir(parents=True)
+                (target / 'skills' / old / 'LICENSE').write_text('MIT License\n')
+            edition.export(target, check_only=True)
+
+    def test_differing_earlier_licenses_refuse_the_export(self):
+        config = json.loads((ROOT / 'catalog/public-edition.json').read_text())
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp)
+            (target / 'provenance.json').write_text('{"skills": [], "files": {}}')
+            for name in config['skills']:
+                olds = {'pg-plan-reader': 'MIT', 'schema-migrator': 'Apache'} if name == 'postgres' else {name: 'MIT'}
+                for old, text in olds.items():
+                    (target / 'skills' / old).mkdir(parents=True)
+                    (target / 'skills' / old / 'LICENSE').write_text(text)
+            stderr = io.StringIO()
+            with self.assertRaises(SystemExit), contextlib.redirect_stderr(stderr):
+                edition.export(target, check_only=True)
+            self.assertIn('Earlier copies of postgres have different licenses', stderr.getvalue())
+
 
 if __name__ == '__main__':
     unittest.main()

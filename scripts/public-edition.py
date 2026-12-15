@@ -53,7 +53,11 @@ def source_dir(name):
 def export(target, check_only=False):
     config = json.loads((ROOT / 'catalog/public-edition.json').read_text())
     retired = json.loads((ROOT / 'catalog/retired-names.json').read_text())
-    previous = {row['owner']: old for old, row in retired.items() if row.get('owner')}
+    # Every earlier name: a merged skill has several.
+    previous = {}
+    for old, row in retired.items():
+        if row.get('owner'):
+            previous.setdefault(row['owner'], []).append(old)
     forbidden = [re.compile(p) for p in config['forbidden']]
     out = target / 'skills'
     staged = target / '.skills-export'
@@ -64,11 +68,14 @@ def export(target, check_only=False):
         src = source_dir(name)
         dest = staged / name
         shutil.copytree(src, dest, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'), symlinks=True)
-        # Licenses come from the published copy, under its current or pre-rename name.
+        # Licenses come from the published copy, under its current name or any earlier one.
         if not any((dest / f).is_file() for f in ('LICENSE', 'LICENSE.txt')):
-            found = [d / f for d in (out / name, out / previous.get(name, name))
-                     for f in ('LICENSE', 'LICENSE.txt') if (d / f).is_file()]
-            if found:
+            current = [out / name / f for f in ('LICENSE', 'LICENSE.txt') if (out / name / f).is_file()]
+            found = current or [out / old / f for old in previous.get(name, [])
+                                for f in ('LICENSE', 'LICENSE.txt') if (out / old / f).is_file()]
+            if len({f.read_bytes() for f in found}) > 1:
+                errors.append('Earlier copies of ' + name + ' have different licenses')
+            elif found:
                 shutil.copy2(found[0], dest / found[0].name)
             else:
                 errors.append('No license for ' + name)
@@ -117,8 +124,14 @@ def export(target, check_only=False):
     provenance = target / 'provenance.json'
     manifest = json.loads(provenance.read_text())
     rows = {row['name']: row for row in manifest['skills']}
-    manifest['skills'] = [{**rows.get(previous.get(n, n), {'origin': 'curated', 'inputs': [n], 'licenses': []}), 'name': n}
-                          for n in config['skills']]
+    skills = []
+    for name in config['skills']:
+        earlier = [rows[name]] if name in rows else [rows[old] for old in previous.get(name, []) if old in rows]
+        row = dict(earlier[0]) if earlier else {'origin': 'curated', 'inputs': [name], 'licenses': []}
+        for key in ('inputs', 'licenses'):
+            row[key] = list(dict.fromkeys(v for e in earlier or [row] for v in e[key]))
+        skills.append({**row, 'name': name})
+    manifest['skills'] = skills
     manifest['source_snapshot'] = __import__('subprocess').check_output(
         ['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip()
     files = {}
