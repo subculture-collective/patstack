@@ -4,7 +4,7 @@
 
 patstack is a personal library of skills for coding agents (Codex, Claude Code, OpenCode, GitHub Copilot and Cursor), with the task profiles that group them and the scripts that validate and install them. A skill is a folder with a `SKILL.md` file and optional references and scripts that an agent loads when a task matches its description.
 
-The repository is published as it is used: profiles, instructions and deployment scripts assume one person's machines and accounts. Read it for ideas or copy individual skills. For a smaller set of skills with the personal setup removed, use [generic-skills](https://github.com/subculture-collective/generic-skills).
+The repository is published as it is used: profiles, instructions and deployment scripts assume one person's machines and accounts. Read it for ideas or copy individual skills. For a smaller set of skills with the personal setup removed, use the [`@subcult/patstack`](https://www.npmjs.com/package/@subcult/patstack) npm package, whose source is [generic-skills](https://github.com/subculture-collective/generic-skills).
 
 ## What is in it
 
