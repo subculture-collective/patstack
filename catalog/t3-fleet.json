@@ -9,7 +9,8 @@
     "buran"
   ],
   "hostHomes": {
-    "soyuz": "/Users/onnwee"
+    "soyuz": "/Users/onnwee",
+    "sputnik": "/home/patrick"
   },
   "hostPython": {
     "soyuz": "/Users/onnwee/.local/share/mise/installs/python/latest/bin/python3"
