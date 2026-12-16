@@ -4,8 +4,9 @@
 every fleet host over SSH, renews a link that expires within seven days by
 pairing again at its current address, and sends problems to the ntfy `homelab`
 topic. Pairing codes pass between processes through pipes and are never
-printed. Laptops and Surfcult are often off, so their links are reported only
-when they expire. The receipt is `~/.local/state/t3-links/last.json`.
+printed. Laptops are often off, so their links are reported only when they
+expire. Surfcult left the mesh in December 2026; add it back to `HOSTS` if it
+returns. The receipt is `~/.local/state/t3-links/last.json`.
 
 Install on Kvant:
 
