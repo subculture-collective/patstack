@@ -23,7 +23,7 @@ import subprocess
 import sys
 import urllib.request
 
-HOSTS = ['soyuz', 'kvant', 'almaz', 'dozor', 'nuc', 'buran', 'sputnik', 'surfcult']
+HOSTS = ['soyuz', 'kvant', 'almaz', 'dozor', 'nuc', 'buran', 'sputnik']
 ALWAYS_ON = {'kvant', 'almaz', 'dozor', 'nuc', 'buran'}
 RENEW_DAYS = 7
 ALERT_DAYS = 3
