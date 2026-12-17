@@ -35,8 +35,8 @@ class RenderTests(unittest.TestCase):
     def test_skill_index_lists_only_skills_outside_core(self):
         text = gi.render('kvant', 'claude', 'x' * 40)
         index = text[text.index('## Skills outside the active list'):text.index('## How I want you to work')]
-        self.assertIn('hillclimb', index)
-        self.assertIn('`build-and-ship`', index)
+        self.assertIn('build-mcp-servers', index)
+        self.assertIn('`build-agent-tools`', index)
         listed = {name.strip() for line in index.splitlines() if line.startswith('- `')
                   for name in line.split(': ', 1)[1].split(',')}
         core = {line for line in (ROOT / 'profiles/core.txt').read_text().splitlines()
