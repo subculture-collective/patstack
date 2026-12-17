@@ -36,7 +36,7 @@
       "node": "/home/onnwee/.local/bin/node"
     },
     "nuc": {
-      "node": "/home/onnwee/.local/share/mise/installs/node/24.15.0/bin/node"
+      "node": "/home/onnwee/.local/share/mise/installs/node/latest/bin/node"
     }
   },
   "sidecarProvenance": {

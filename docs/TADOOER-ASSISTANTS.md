@@ -104,7 +104,9 @@ limits.
 
 
 The six-device rollout now has separate scoped tokens and a verified production
-read on each host. Those tokens expire November 10, 2026; their private per-host
-metadata receipts record the exact expiry and confirmation policy. Rotate or
-revoke through Connections, then repeat a read. Hosted OAuth remains a separate
+read on each host. The original tokens were due to expire on November 10, 2026.
+Dozor, Kvant, Almaz, NUC and Sputnik received new ones on December 16, 2026;
+check their expiry in Connections, because the server rejects an expired token
+as `AUTOMATION_TOKEN_INVALID`. Rotate or revoke through Connections, then repeat
+a read. Hosted OAuth remains a separate
 qualification: the public discovery URL returned HTML during the rollout.
