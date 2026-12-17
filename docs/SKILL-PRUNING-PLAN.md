@@ -214,3 +214,8 @@ Phase 2 runs. Adopt it only if it beats the current setup on those tasks.
    `pci-dss-compliance`, `use-obsidian-cli`, `karakeep-bookmarks`,
    `check-and-tune-systems`, `configure-opencode`, `build-opentui-apps` and
    `tradingview-lightweight-charts`. Selectable skills drop from 105 to 70.
+8. On 2026-12-17 the owner made Sputnik's lineup the default core on every
+   host. They had applied `build-and-ship` and `operate-homelab` there by hand
+   on 2026-12-14, so core is now the union of those two sets and the previous
+   11: 42 skills. This reverses decisions 2 and 6 for those skills. The 35
+   archived skills stay archived.

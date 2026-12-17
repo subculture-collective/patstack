@@ -79,12 +79,13 @@ class ConsolidationTests(unittest.TestCase):
             self.assertEqual(selected, set(names))
             self.assertEqual(len(selected), 70)
             core = selection(ROOT, [])[0]
-            self.assertEqual(len(core), 11)
+            self.assertEqual(len(core), 42)
             self.assertIn('write-plainly', core)
             self.assertIn('create-subcult-branding', core)
             self.assertIn('style-web-ui', core)
-            self.assertNotIn('postgres', core)
-            self.assertIn('postgres', selection(ROOT, ['build-and-ship'])[0])
+            self.assertIn('postgres', core)
+            self.assertNotIn('build-mcp-servers', core)
+            self.assertIn('build-mcp-servers', selection(ROOT, ['build-agent-tools'])[0])
         finally:
             del sys.path[:2]
 

@@ -15,7 +15,7 @@ there is no separate always-installed personal layer.
 
 ## Everyday core
 
-`core` selects **11 skills** for frequent repository, web/API,
+`core` selects **42 skills** for frequent repository, web/API,
 documentation and operations work. It includes planning, debugging, review,
 Git/CI delivery, UI quality, common languages, data changes, research,
 verification and continuation. Related workflows load conditional procedures
@@ -35,18 +35,18 @@ belong to at least one set, including core.
 
 | Stack | Added beyond core | Total selected | Use it for |
 |---|---|---|---|
-| [`core`](../profiles/CATALOG.md#core) | 0 | 11 | Fleet rules for Git, PRs, issues, CI and secrets, plus requirements, architecture, UI style, branding and plain writing. |
-| [`build-agent-tools`](../profiles/CATALOG.md#build-agent-tools) | 14 | 25 | Build and configure agents, MCP servers, CLIs, retrieval, evaluations and development environments. |
-| [`build-and-ship`](../profiles/CATALOG.md#build-and-ship) | 28 | 39 | Take a feature from understanding and design through implementation, review, tests and a PR. |
-| [`creative-production`](../profiles/CATALOG.md#creative-production) | 6 | 17 | Plan and produce visual, audio, video or slide material with a coherent voice and delivery format. |
-| [`data-and-decisions`](../profiles/CATALOG.md#data-and-decisions) | 5 | 16 | Investigate evidence, analyze data, compare alternatives and communicate a decision. |
-| [`diagnose-and-repair`](../profiles/CATALOG.md#diagnose-and-repair) | 11 | 22 | Reproduce a failure, inspect code/runtime evidence, repair it and prove the result. |
-| [`fiction-and-worlds`](../profiles/CATALOG.md#fiction-and-worlds) | 10 | 21 | Develop stories and settings, draft scenes, revise character/dialogue, and maintain continuity. |
-| [`learn-and-practice`](../profiles/CATALOG.md#learn-and-practice) | 5 | 16 | Plan learning, study examples, tutor, build exercises and review progress. |
-| [`mobile-and-interfaces`](../profiles/CATALOG.md#mobile-and-interfaces) | 6 | 17 | Build and test mobile, terminal, editor, browser and interactive interfaces. |
-| [`operate-homelab`](../profiles/CATALOG.md#operate-homelab) | 5 | 16 | Operate services and personal tools, investigate incidents, change infrastructure and verify recovery. |
-| [`product-and-launch`](../profiles/CATALOG.md#product-and-launch) | 6 | 17 | Research a market, choose positioning, prepare brand/product copy, refine the interface and plan a launch. |
-| [`research-and-write`](../profiles/CATALOG.md#research-and-write) | 6 | 17 | Find and check sources, develop an argument, write or revise, and produce documents. |
+| [`core`](../profiles/CATALOG.md#core) | 0 | 42 | Everyday development and homelab work: design, implementation, review, tests, Git, CI, secrets, services, branding and plain writing. |
+| [`build-agent-tools`](../profiles/CATALOG.md#build-agent-tools) | 8 | 50 | Build and configure agents, MCP servers, CLIs, retrieval, evaluations and development environments. |
+| [`build-and-ship`](../profiles/CATALOG.md#build-and-ship) | 0 | 42 | Take a feature from understanding and design through implementation, review, tests and a PR. |
+| [`creative-production`](../profiles/CATALOG.md#creative-production) | 5 | 47 | Plan and produce visual, audio, video or slide material with a coherent voice and delivery format. |
+| [`data-and-decisions`](../profiles/CATALOG.md#data-and-decisions) | 3 | 45 | Investigate evidence, analyze data, compare alternatives and communicate a decision. |
+| [`diagnose-and-repair`](../profiles/CATALOG.md#diagnose-and-repair) | 2 | 44 | Reproduce a failure, inspect code/runtime evidence, repair it and prove the result. |
+| [`fiction-and-worlds`](../profiles/CATALOG.md#fiction-and-worlds) | 9 | 51 | Develop stories and settings, draft scenes, revise character/dialogue, and maintain continuity. |
+| [`learn-and-practice`](../profiles/CATALOG.md#learn-and-practice) | 2 | 44 | Plan learning, study examples, tutor, build exercises and review progress. |
+| [`mobile-and-interfaces`](../profiles/CATALOG.md#mobile-and-interfaces) | 1 | 43 | Build and test mobile, terminal, editor, browser and interactive interfaces. |
+| [`operate-homelab`](../profiles/CATALOG.md#operate-homelab) | 0 | 42 | Operate services and personal tools, investigate incidents, change infrastructure and verify recovery. |
+| [`product-and-launch`](../profiles/CATALOG.md#product-and-launch) | 6 | 48 | Research a market, choose positioning, prepare brand/product copy, refine the interface and plan a launch. |
+| [`research-and-write`](../profiles/CATALOG.md#research-and-write) | 3 | 45 | Find and check sources, develop an argument, write or revise, and produce documents. |
 
 The [membership reference](../profiles/CATALOG.md) lists the core and every
 set's additions with source links and descriptions. The additions exclude
