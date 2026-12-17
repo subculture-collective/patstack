@@ -23,7 +23,7 @@
       "node": "/home/onnwee/.local/share/mise/installs/node/24.18.0/bin/node"
     },
     "sputnik": {
-      "node": "/home/onnwee/.local/share/mise/installs/node/24.21.0/bin/node"
+      "node": "/home/patrick/.local/share/mise/installs/node/latest/bin/node"
     },
     "soyuz": {
       "node": "/Users/onnwee/.local/share/mise/installs/node/24.21.0/bin/node",

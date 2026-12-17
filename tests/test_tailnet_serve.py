@@ -9,7 +9,7 @@ spec.loader.exec_module(serve)
 
 def healthy():
     t3 = {'listener': ':443/', 'target': 'http://127.0.0.1:3773', 'answers': True}
-    return {host: {'operator': None if host == 'soyuz' else 'onnwee', 'entries': [t3]} for host in serve.HOSTS}
+    return {host: {'operator': serve.OPERATORS.get(host), 'entries': [t3]} for host in serve.HOSTS}
 
 
 class EntryTests(unittest.TestCase):
@@ -42,6 +42,12 @@ class AssessmentTests(unittest.TestCase):
         results = healthy()
         results['kvant']['entries'].append({'listener': ':5173/', 'target': 'http://127.0.0.1:5173', 'answers': False})
         self.assertEqual(serve.assess(results), ['kvant: tailscale serve :5173/ -> http://127.0.0.1:5173 has nothing listening'])
+
+    def test_expects_sputniks_own_user(self):
+        results = healthy()
+        results['sputnik']['operator'] = 'onnwee'
+        self.assertEqual(serve.assess(results), ['sputnik: Tailscale operator is onnwee, not patrick; '
+                                                 'fix with sudo tailscale set --operator=patrick'])
 
     def test_reports_missing_operator_on_linux_only(self):
         results = healthy()

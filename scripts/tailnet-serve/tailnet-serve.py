@@ -5,7 +5,7 @@ Agents publish dev servers with `tailscale serve --bg` and remove the entry with
 `off` when they stop the server (instructions/WORKING.md). This check runs on
 Kvant once a day. It sends itself to each host over SSH and runs there with
 --probe, then reports two problems: a serve entry whose target no longer
-answers, and a Linux host whose Tailscale operator is not onnwee (agents there
+answers, and a Linux host whose Tailscale operator is not its agent user (agents there
 cannot run `tailscale serve` without sudo). Problems go to the ntfy `homelab`
 topic when NTFY_URL and NTFY_TOKEN are set (the systemd unit reads
 /etc/ntfy-publisher/env). Laptops are often off, so they are skipped when they
@@ -27,9 +27,8 @@ from urllib.parse import urlsplit
 
 HOSTS = ['soyuz', 'kvant', 'almaz', 'dozor', 'nuc', 'buran', 'sputnik']
 ALWAYS_ON = {'kvant', 'almaz', 'dozor', 'nuc', 'buran'}
-OPERATOR = 'onnwee'
 # The macOS app on Soyuz accepts serve changes from the logged-in user and has no operator.
-OPERATOR_HOSTS = {'kvant', 'almaz', 'dozor', 'nuc', 'buran', 'sputnik'}
+OPERATORS = {'kvant': 'onnwee', 'almaz': 'onnwee', 'dozor': 'onnwee', 'nuc': 'onnwee', 'buran': 'onnwee', 'sputnik': 'patrick'}
 TAILSCALE = ['tailscale', '/usr/local/bin/tailscale', '/Applications/Tailscale.app/Contents/MacOS/Tailscale']
 
 
@@ -103,9 +102,10 @@ def assess(results):
         if result.get('error'):
             problems.append(f'{host}: {result["error"]}')
             continue
-        if host in OPERATOR_HOSTS and result.get('operator') != OPERATOR:
-            problems.append(f'{host}: Tailscale operator is {result.get("operator") or "unset"}, not {OPERATOR}; '
-                            f'fix with sudo tailscale set --operator={OPERATOR}')
+        operator = OPERATORS.get(host)
+        if operator and result.get('operator') != operator:
+            problems.append(f'{host}: Tailscale operator is {result.get("operator") or "unset"}, not {operator}; '
+                            f'fix with sudo tailscale set --operator={operator}')
         for entry in result.get('entries', []):
             if not entry['answers']:
                 problems.append(f'{host}: tailscale serve {entry["listener"]} -> {entry["target"]} has nothing listening')

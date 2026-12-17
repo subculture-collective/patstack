@@ -23,7 +23,8 @@ and `verify`. Saved plans guard configuration hashes; private receipts contain
 backups and exact deployment hashes. Native CLIs own their plugin caches.
 
 Known personal hosts: Kvant, Sputnik, Soyuz, Dozor, Almaz and NUC. Linux user
-homes are `/home/onnwee`; Soyuz uses `/Users/onnwee`. Codex CLI and its desktop
+homes are `/home/onnwee`, except `/home/patrick` on Sputnik; Soyuz uses
+`/Users/onnwee`. Codex CLI and its desktop
 runtime share the user's Codex configuration unless an installation explicitly
 sets another `CODEX_HOME`. Claude Code uses its user configuration. Claude Desktop has a separate connector/configuration contract; this installer
 targets Claude Code. Inventory a desktop installation separately before
