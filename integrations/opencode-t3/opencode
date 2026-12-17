@@ -1,0 +1,15 @@
+#!/bin/sh
+# T3's OpenCode launcher. T3 runs ~/.local/share/opencode-t3/opencode, a link to
+# this file. It keeps T3's OpenCode config, data, state and cache apart from the
+# user's own OpenCode, and runs the newest OpenCode mise installed, so T3
+# follows mise upgrades without edits here.
+base="$HOME/.local/share/opencode-t3"
+export XDG_DATA_HOME="$base/data" XDG_CONFIG_HOME="$base/config" XDG_STATE_HOME="$base/state"
+export XDG_CACHE_HOME="$HOME/.cache/opencode-t3" OPENCODE_CONFIG_DIR="$base/config/opencode"
+for root in "$HOME/.local/share/mise/installs/opencode/latest" "$HOME/.local/share/mise/installs/npm-opencode-cli/latest"; do
+  for bin in "$root/node_modules/.bin/opencode" "$root/opencode"; do
+    [ -x "$bin" ] && exec "$bin" "$@"
+  done
+done
+echo "opencode-t3: no OpenCode installed by mise; run 'mise install opencode'" >&2
+exit 127

@@ -20,7 +20,8 @@
     "shared"
   ],
   "fleetDirectories": {
-    "integrations/fleet-mcp": ".local/share/fleet-mcp"
+    "integrations/fleet-mcp": ".local/share/fleet-mcp",
+    "integrations/opencode-t3": ".local/share/opencode-t3-launcher"
   },
   "claudeAccountManaged": [
     "buffer"
@@ -80,6 +81,15 @@
       "command": "/usr/bin/python3",
       "args": [
         "{home}/.local/share/fleet-mcp/cloudflare"
+      ]
+    },
+    "github": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "{home}/.local/share/fleet-mcp/github"
+      ],
+      "clients": [
+        "opencode"
       ]
     }
   },

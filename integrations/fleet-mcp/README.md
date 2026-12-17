@@ -11,6 +11,7 @@ server without starting it.
 | `gitea-mcp` | gitea-mcp 1.13.0 binary, checked by SHA-256, cached in `~/.cache/fleet-mcp` | `subcult-agent` login in `~/.config/agent-identity/tea/config.yml` |
 | `postgres` | Postgres MCP Pro 0.3.0 image by digest, restricted mode, on NUC (other hosts reach it over SSH) | `~/.config/fleet-mcp/pg17-apps-mcp-monitor` on NUC: role `mcp_monitor`, `pg_monitor` only, read-only, 30 s statement timeout |
 | `cloudflare` | Cloudflare API MCP (`https://mcp.cloudflare.com/mcp`) through mcp-remote 0.18.1 | read-only API token in `~/.config/fleet-mcp/cloudflare-api-token` |
+| `github` | github-mcp-server 1.10.1, installed and run by `mise exec` (OpenCode only) | `GITHUB_PERSONAL_ACCESS_TOKEN` or `gh auth token` |
 
 The Postgres server ignores end of input, so its wrapper forwards input itself
 and removes its container when the client goes away; containers left by a
