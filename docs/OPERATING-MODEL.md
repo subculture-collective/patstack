@@ -165,6 +165,11 @@ and private backups are under `~/.local/state/agent-global-instructions/`;
 `rollback` restores the latest run only when every touched file still matches
 its receipt. Start a fresh agent session to load a change.
 
+On Sputnik, Omarchy links the same client files to `~/.agents/AGENTS.md` when you
+pick a default agent or install an AI client (`omarchy-agent-instructions`), and
+keeps the replaced file as `.bak`. If `verify` then fails there, plan and apply
+again.
+
 ## Runtime instruction chain
 
 ### Fleet Gitea identity
@@ -285,4 +290,4 @@ file. Deploy wrapper changes without `--additive`, which keeps a differing
 folder in place. `scripts/t3-links/` checks and renews the T3 agent-link mesh daily from
 Kvant and reports gaps to ntfy. `scripts/tailnet-serve/` checks daily from Kvant for
 Tailscale Serve entries whose target no longer answers and Linux hosts whose
-Tailscale operator is not `onnwee`, and reports them to ntfy.
+Tailscale operator is not the host's agent user, and reports them to ntfy.

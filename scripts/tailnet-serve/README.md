@@ -8,8 +8,9 @@ topic:
 
 - a serve entry whose target no longer answers, usually a dev server an agent
   stopped without removing its entry;
-- a Linux host whose Tailscale operator is not `onnwee`, so agents there cannot
-  run `tailscale serve` without sudo.
+- a Linux host whose Tailscale operator is not its agent user (`onnwee`, or
+  `patrick` on Sputnik), so agents there cannot run `tailscale serve` without
+  sudo.
 
 Soyuz and Sputnik are often off and are skipped when they do not answer. The
 receipt, with every host's entries, is `~/.local/state/tailnet-serve/last.json`.
