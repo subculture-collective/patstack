@@ -27,14 +27,13 @@ HOSTS = ['soyuz', 'kvant', 'almaz', 'dozor', 'nuc', 'buran', 'sputnik']
 ALWAYS_ON = {'kvant', 'almaz', 'dozor', 'nuc', 'buran'}
 RENEW_DAYS = 7
 ALERT_DAYS = 3
-# Soyuz runs T3 from its desktop app; the Linux hosts run the newest downloaded runtime.
-T3 = {'soyuz': '"$HOME/.local/bin/t3"'}
-RUNTIME = ('"$(ls -d "$HOME"/.t3/runtime/versions/*/t3 2>/dev/null | sort -V | tail -1)"')
+# T3 keeps this command on the running server's version. A newer downloaded runtime
+# refuses to open the server's database (ServerOwnsDatabaseError).
+T3 = '"$HOME/.local/bin/t3"'
 
 
 def run(host, command, stdin=None, timeout=120):
-    t3 = T3.get(host, RUNTIME)
-    script = f't3={t3}; [ -x "$t3" ] || t3="$HOME/.local/bin/t3"; "$t3" {command}'
+    script = f'{T3} {command}'
     local = socket.gethostname().split('.')[0] == host
     argv = ['bash', '-c', script] if local else ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', host, script]
     return subprocess.run(argv, input=stdin, capture_output=True, text=True, timeout=timeout)
